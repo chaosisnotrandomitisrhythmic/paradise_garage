@@ -7,7 +7,7 @@ title: Ship Sket — Window #1, Madrid, 28 Nov 2026
 
 A study set: 42 minutes of Ship Sket's slot at Window #1 (Espacio Perpendicular, Madrid, night of 28 Nov 2026), recorded on a phone on the dancefloor and taken apart afterwards. UK and US rap next to bass-heavy club tracks, at 160 BPM and then at 140. Ten tracks are named and three stretches are not. The goal is the same as with the [Barely Legal mix]({{ '/barely-legal-nts-2015' | relative_url }}): work out what was played and how, to learn to DJ the style.
 
-- **Listen:** [all ten on YouTube, in set order](https://www.youtube.com/watch_videos?video_ids=kY19z1fufBg,JnI_WKtxjcY,0b0NAimIyqA,C6iAzyhm0p0,klZNGZ59UPw,my9FU1b2VoI,_6oFOb7tp60,zbuDi6f5an8,pF1kGC7Vjq4,vTcLeAZO5Wk) (an unsaved list, rebuilt each time the link is opened)
+- **Listen:** [all ten on YouTube, in set order](https://www.youtube.com/watch_videos?video_ids=kY19z1fufBg,JnI_WKtxjcY,0b0NAimIyqA,C6iAzyhm0p0,klZNGZ59UPw,my9FU1b2VoI,_6oFOb7tp60,zbuDi6f5an8,pF1kGC7Vjq4,vTcLeAZO5Wk&title=Ship%20Sket%20at%20Window%2C%20Madrid%2C%2028%20Nov%202026) (an unsaved list, rebuilt each time the link is opened)
 - **Data:** [`metadata/ship-sket-window-2026-11-28.csv`](https://github.com/chaosisnotrandomitisrhythmic/paradise_garage/blob/master/metadata/ship-sket-window-2026-11-28.csv)
 - **The recording** covers 02:17 to 02:58 of a slot that began at 02:00. It is not published. Times below are minutes into it, good to about 20 seconds.
 
