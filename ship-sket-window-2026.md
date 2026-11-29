@@ -103,11 +103,10 @@ A ✅ means two independent checks agree on the track, the place and the speed. 
 
 ## Getting the tracks
 
-None of the ten is in the library yet.
+**In the library** (playlist tag `Ship Sket · Window #1, Madrid (28 Nov 2026)`): the six that are on Spotify, recorded lossless (1, 2, 3, 4, 7, 8), and study copies of the other four. Light Headed comes from the YouTube upload (140 kbps Opus, tagged `source=youtube`) and the three edits from his SoundCloud (160 kbps AAC, tagged `source=soundcloud`). The study copies are fine to learn the set; replace them with the releases to play out.
 
-1. **Bandcamp first:** Light Headed is on [*Halfway Gone*](https://yaleesahall.bandcamp.com/album/halfway-gone) (Timedance036). The three edits are on [his SoundCloud](https://soundcloud.com/hdmurder), and the Trapside Living one is linked to the pack [*Fertile Ed1ts for the Shadow of Spring*](https://hdmurder.bandcamp.com/album/fertile-ed1ts-for-the-shadow-of-spring).
+1. **Bandcamp first:** Light Headed is on [*Halfway Gone*](https://yaleesahall.bandcamp.com/album/halfway-gone) (Timedance036); it is not on Spotify. The three edits are on [his SoundCloud](https://soundcloud.com/hdmurder), and the Trapside Living one is linked to the pack [*Fertile Ed1ts for the Shadow of Spring*](https://hdmurder.bandcamp.com/album/fertile-ed1ts-for-the-shadow-of-spring).
 2. **Labels:** Tantrum is on Exit Records' *Who Is Richie Brains?*; Protocol is a Dial 1 Music single.
-3. **Streaming:** the four rap singles (2, 3, 4, 7) are on the streaming services.
 
 > The Bandcamp links come from the uploads' own descriptions and were not opened; check them before buying.
 
