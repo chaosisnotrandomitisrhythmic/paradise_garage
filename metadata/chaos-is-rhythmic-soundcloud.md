@@ -3,6 +3,11 @@
 SoundCloud: https://soundcloud.com/andreas-daiminger/dirty-talk-at-the-paradise
 Uploaded 2026-02-12, 3:26:56. Spotify playlist: https://open.spotify.com/playlist/4C0FCkcwYVDlkbYbRSzPuf
 
+## The recording
+
+- Library: `~/Music/Library/flac/_Mixes/Andreas Daiminger - Chaos is Rhythmic.flac` (FLAC, 16-bit / 44.1 kHz, 3:26:56, 1.3 GB, cover embedded; archived 2026-12-04, bit-identical to the WAV master). The `_Mixes` folder is outside what `pg` scans (it reads `flac/*.flac` only), so the mix stays out of the track catalog.
+- Play it: Navidrome (private, home network only) or Amperfy on the phone: album *Chaos is Rhythmic* by Andreas Daiminger, genre *DJ Mix*.
+
 ## Original SoundCloud description (copied 2026-11-30, before the tracklist was taken off)
 
 A journey from post-punk tension through mutant disco and proto-house into acid euphoria and back down through the smoke. NYC lofts, Madrid basements, Lagos studios, Berlin bunkers — connected by rhythm, attitude, and the spaces between genres that didn't have names yet.
