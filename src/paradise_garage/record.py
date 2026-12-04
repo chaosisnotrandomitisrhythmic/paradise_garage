@@ -9,6 +9,7 @@ import re
 import subprocess
 import sys
 import time
+import unicodedata
 from pathlib import Path
 
 from . import enrich, split
@@ -37,6 +38,10 @@ def _ffprobe_duration(path: Path) -> float | None:
 
 
 def _norm(s: str) -> str:
+    # Fold accents first: macOS stores filenames decomposed (NFD), Spotify sends
+    # composed (NFC) titles, and without folding "ã" survives as "a" on one side
+    # and vanishes on the other, so --skip-existing re-records every such track.
+    s = "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c))
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
@@ -258,7 +263,10 @@ def _capture_one(track, flac_dir: Path, trim_silence: bool = True) -> str | None
                 ["ffmpeg", "-hide_banner", "-i", out,
                  "-af", "silencedetect=noise=-50dB:d=10", "-f", "null", "-"],
                 capture_output=True, text=True)
-            if "silence_start" in sil.stderr:
+            # a silent outro that runs to the end of the file is the master, not a
+            # dropout (stalls are caught by the position watch above)
+            ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", sil.stderr)]
+            if any(e < d - 1.0 for e in ends):
                 reason = "contains a ≥10s silent stretch (stall/dropout)"
         if reason:
             print(f"    ! capture failed ({reason}) — removing stub, keeping {tmp}")
