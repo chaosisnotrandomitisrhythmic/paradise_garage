@@ -10,10 +10,30 @@ Mixxx-dev, Xone:96, Traktor MK2 timecode vinyl, X1 MK3. The full 41-track list i
 [`playlists/chaos-is-rhythmic.m3u8`](playlists/chaos-is-rhythmic.m3u8) and in Mixxx as
 *Chaos is Rhythmic*. Tracklist source: [metadata/chaos-is-rhythmic-soundcloud.md](metadata/chaos-is-rhythmic-soundcloud.md).
 
-**What these notes are not:** nobody wrote down how the February 2026 mix was actually mixed, and
-the tracklist was never timestamped against the recording. The recording itself is only on
-SoundCloud. What follows is a proposal from the tracks' tempo, key and structure. To compare with
-what you really did, the mix can be captured from SoundCloud and the transitions measured.
+**How the February 2026 mix really went.** The original upload (SoundCloud → Edit → Download
+file, a 44.1 kHz WAV, kept at `~/Music/Mixes/dirty_talk_at_the_paradise_garage.wav` on xenolaptop)
+was fingerprinted against the 41 library tracks on 2026-12-04 (`localmatch.py`, 39 of 41 found
+with confidence; *Optimo* and *Moody* not, *Go Bang!* only weakly). The headline: **every track
+plays at its original speed (±0.1 %)**. Nothing was pitched to match; the transitions are overlaps
+of tracks at their own tempo, between 20 s and 1 min 40 s long.
+
+| Transition | Incoming starts | Overlap |
+|---|---|---|
+| 26 → 27 *Enjoy Your Life* → *Better Change Your Mind* | 2:05:48 | ~20 s |
+| 27 → 28 → *Can You Feel It* | 2:13:40 | ~30 s |
+| 28 → 29 → *Strings of Life* | 2:18:11 | ~1 min 20 s |
+| 29 → 30 → *Acid Tracks* (from its 1:20, played to 11:20) | 2:25:26 | ~20 s |
+| 30 → 31 → *We Call It Acieeed* | 2:35:08 | ~17 s |
+| 31 → 32 → *Rich in Paradise* | 2:37:33 | ~50 s |
+| 32 → 33 → *French Kiss* | 2:41:22 | ~1 min 35 s |
+| 33 → 34 → *Anthem* | 2:49:49 | ~1 min 20 s (if *French Kiss* ran to its end) |
+
+Each transition is cut out as a clip, 20 s either side, in
+`~/Music/Mixes/chaos-is-rhythmic-transitions/` on xenolaptop: listen to the real one before
+practising it. Overlap lengths assume the outgoing track ran to its end; a fade-out shortens the
+audible part. Full timeline: `~/Work/cosmosis/cir-mix/timeline.tsv`.
+
+The proposals below are how to do the same moves on the new setup, where you *can* match tempo.
 
 BPM and key are Mixxx's analysis (key in Camelot). Check the BPM by ear where it says so.
 
