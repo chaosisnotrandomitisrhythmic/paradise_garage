@@ -38,3 +38,14 @@ Tracks to record & ingest:
 Unmatched gaps: ~27:20–31:30, ~41:40–47:50, ~49:00–53:40 (likely obscure/unreleased edits)
 
 Once recorded, run `pg ingest <file.flac>` to analyze and add to catalog.
+
+## Room Acoustics
+
+Idea from an Instagram story by pattrn_parallax (8 Dec 2026): [REW (Room EQ Wizard)](https://www.roomeqwizard.com/), free, runs on Linux.
+
+- [ ] **Install REW** on the laptop
+- [ ] **Simulate the room** — enter length, width and height in REW's Room Simulator, try speaker and listening positions, note where the bass nulls fall
+- [ ] **Get a measurement mic** — a calibrated USB one such as the miniDSP UMIK-1 (~€100)
+- [ ] **Measure** — sweep each speaker at the listening spot: frequency response, waterfall, RT60
+- [ ] **Act on it** — placement first, then bass traps and first-reflection absorption, EQ last (it cuts peaks, it cannot fill nulls)
+- [ ] **Check against the turntable platform** — which room modes sit near the 42 Hz of the Sylomer pads ([desk]({{ '/desk' | relative_url }})), and where the decks get the least bass pressure
