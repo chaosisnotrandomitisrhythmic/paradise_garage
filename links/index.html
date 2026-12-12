@@ -1,0 +1,81 @@
+---
+layout: null
+permalink: /links/
+---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chaos is Rhythmic</title>
+  <meta property="og:title" content="Chaos is Rhythmic">
+  <meta property="og:description" content="Mixes">
+  <meta property="og:image" content="{{ '/links/nuestra-parte-de-noche.jpg' | absolute_url }}">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #07161d;
+      color: #f5e2aa;
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 48px 20px 64px;
+    }
+    main { width: 100%; max-width: 420px; }
+    h1 {
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.45em;
+      text-transform: uppercase;
+      text-align: center;
+      color: #7a6850;
+      margin-bottom: 36px;
+    }
+    a.mix {
+      display: block;
+      color: inherit;
+      text-decoration: none;
+      margin-bottom: 40px;
+    }
+    a.mix img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border: 1px solid #595240;
+    }
+    a.mix .name {
+      display: block;
+      margin-top: 14px;
+      font-size: 16px;
+      color: #f5e2aa;
+    }
+    a.mix .go {
+      display: block;
+      margin-top: 4px;
+      font-size: 13px;
+      color: #f4a153;
+    }
+    a.mix:hover img, a.mix:focus-visible img { border-color: #f4a153; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Chaos is Rhythmic</h1>
+
+    <a class="mix" href="https://soundcloud.com/andreas-daiminger/npn-mix-draft2-for-soundcloud">
+      <img src="{{ '/links/nuestra-parte-de-noche.jpg' | relative_url }}" alt="Nuestra Parte de Noche" width="800" height="800">
+      <span class="name">Nuestra Parte de Noche</span>
+      <span class="go">Escuchar en SoundCloud →</span>
+    </a>
+
+    <a class="mix" href="https://soundcloud.com/andreas-daiminger/dirty-talk-at-the-paradise">
+      <img src="{{ '/links/chaos-is-rhythmic.jpg' | relative_url }}" alt="Chaos is Rhythmic" width="800" height="800">
+      <span class="name">Chaos is Rhythmic</span>
+      <span class="go">Escuchar en SoundCloud →</span>
+    </a>
+  </main>
+</body>
+</html>
