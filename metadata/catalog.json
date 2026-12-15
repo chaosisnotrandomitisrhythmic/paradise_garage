@@ -5464,6 +5464,7 @@
       "true_peak_dbtp": 0.3,
       "duration_sec": 221.0,
       "playlists": [
+        "Dance Dojo Slow Salsa",
         "Sauce"
       ],
       "added": "2026-11-05T23:31:21.623368"
@@ -5617,6 +5618,7 @@
       "true_peak_dbtp": 1.3,
       "duration_sec": 334.1,
       "playlists": [
+        "Dance Dojo Slow Salsa",
         "Sauce"
       ],
       "added": "2026-11-06T00:31:30.810460"
@@ -5719,6 +5721,7 @@
       "true_peak_dbtp": -0.2,
       "duration_sec": 336.1,
       "playlists": [
+        "Dance Dojo Slow Salsa",
         "Sauce"
       ],
       "added": "2026-11-06T01:08:58.238059"
@@ -6144,6 +6147,7 @@
       "true_peak_dbtp": 0.0,
       "duration_sec": 351.0,
       "playlists": [
+        "Dance Dojo Slow Salsa",
         "Sauce"
       ],
       "added": "2026-11-06T03:48:56.273754"
@@ -8422,6 +8426,7 @@
       "true_peak_dbtp": 0.1,
       "duration_sec": 294.3,
       "playlists": [
+        "Dance Dojo Slow Salsa",
         "Sauce"
       ],
       "added": "2026-11-06T19:21:01.666177"
@@ -8490,6 +8495,7 @@
       "true_peak_dbtp": 0.7,
       "duration_sec": 287.6,
       "playlists": [
+        "Dance Dojo Slow Salsa",
         "Sauce"
       ],
       "added": "2026-11-06T19:40:25.327134"
@@ -8575,6 +8581,7 @@
       "true_peak_dbtp": 0.1,
       "duration_sec": 283.3,
       "playlists": [
+        "Dance Dojo Slow Salsa",
         "Sauce"
       ],
       "added": "2026-11-06T20:08:06.158385"
@@ -8830,6 +8837,7 @@
       "true_peak_dbtp": 0.2,
       "duration_sec": 205.8,
       "playlists": [
+        "Dance Dojo Slow Salsa",
         "Sauce"
       ],
       "added": "2026-11-06T21:37:52.634492"
@@ -8847,6 +8855,7 @@
       "true_peak_dbtp": 0.2,
       "duration_sec": 270.6,
       "playlists": [
+        "Dance Dojo Slow Salsa",
         "Sauce"
       ],
       "added": "2026-11-06T21:43:04.251873"
@@ -9000,6 +9009,7 @@
       "true_peak_dbtp": -1.5,
       "duration_sec": 297.9,
       "playlists": [
+        "Dance Dojo Slow Salsa",
         "Sauce"
       ],
       "added": "2026-11-06T22:23:37.833265"
@@ -9459,6 +9469,7 @@
       "true_peak_dbtp": -0.8,
       "duration_sec": 312.6,
       "playlists": [
+        "Dance Dojo Slow Salsa",
         "Sauce"
       ],
       "added": "2026-11-07T01:01:16.934621"
@@ -9510,6 +9521,7 @@
       "true_peak_dbtp": 0.4,
       "duration_sec": 321.2,
       "playlists": [
+        "Dance Dojo Slow Salsa",
         "Sauce"
       ],
       "added": "2026-11-07T01:18:21.865219"
@@ -10177,7 +10189,772 @@
         "Alek Lee — Popular (Nov 2026)"
       ],
       "added": "2026-11-09T13:45:27.451222"
+    },
+    "The Shins - New Slang.flac": {
+      "artist": "The Shins",
+      "title": "New Slang",
+      "filename": "The Shins - New Slang.flac",
+      "path": "/home/andreas/Music/Library/flac/The Shins - New Slang.flac",
+      "bpm": 129.2,
+      "key": "C major",
+      "camelot": "8B",
+      "energy": "mid",
+      "lufs": -15.9,
+      "true_peak_dbtp": -3.9,
+      "duration_sec": 231.2,
+      "playlists": [
+        "Looking for the magic"
+      ],
+      "added": "2026-11-19T13:41:36.582980"
+    },
+    "Nina Simone - Let It Be Me.flac": {
+      "artist": "Nina Simone",
+      "title": "Let It Be Me",
+      "filename": "Nina Simone - Let It Be Me.flac",
+      "path": "/home/andreas/Music/Library/flac/Nina Simone - Let It Be Me.flac",
+      "bpm": 95.7,
+      "key": "F# major",
+      "camelot": "2B",
+      "energy": "mid",
+      "lufs": -17.3,
+      "true_peak_dbtp": -0.8,
+      "duration_sec": 207.8,
+      "playlists": [
+        "Looking for the magic"
+      ],
+      "added": "2026-11-20T13:03:27.658836"
+    },
+    "Yaleesa Hall - Light Headed.flac": {
+      "artist": "Yaleesa Hall",
+      "title": "Light Headed",
+      "filename": "Yaleesa Hall - Light Headed.flac",
+      "path": "/home/andreas/Music/Library/flac/Yaleesa Hall - Light Headed.flac",
+      "bpm": 139.7,
+      "key": "F# major",
+      "camelot": "2B",
+      "energy": "high",
+      "lufs": -10.5,
+      "true_peak_dbtp": 0.2,
+      "duration_sec": 337.1,
+      "playlists": [
+        "Ship Sket · Window #1, Madrid (28 Nov 2026)"
+      ],
+      "added": "2026-11-29T11:24:57.985482"
+    },
+    "DrllxMtchll, D.I - Trapside Living (Can't Stop Ed1t).flac": {
+      "artist": "DrllxMtchll, D.I",
+      "title": "Trapside Living (Can't Stop Ed1t)",
+      "filename": "DrllxMtchll, D.I - Trapside Living (Can't Stop Ed1t).flac",
+      "path": "/home/andreas/Music/Library/flac/DrllxMtchll, D.I - Trapside Living (Can't Stop Ed1t).flac",
+      "bpm": 147.7,
+      "key": "F minor",
+      "camelot": "4A",
+      "energy": "high",
+      "lufs": -9.7,
+      "true_peak_dbtp": 0.6,
+      "duration_sec": 323.0,
+      "playlists": [
+        "Ship Sket · Window #1, Madrid (28 Nov 2026)"
+      ],
+      "added": "2026-11-29T11:25:10.863703"
+    },
+    "TeeZandos, EsDeeKid, Evanescence - 50,000 Alchemical Tears Ed1t.flac": {
+      "artist": "TeeZandos, EsDeeKid, Evanescence",
+      "title": "50,000 Alchemical Tears Ed1t",
+      "filename": "TeeZandos, EsDeeKid, Evanescence - 50,000 Alchemical Tears Ed1t.flac",
+      "path": "/home/andreas/Music/Library/flac/TeeZandos, EsDeeKid, Evanescence - 50,000 Alchemical Tears Ed1t.flac",
+      "bpm": 139.7,
+      "key": "B minor",
+      "camelot": "10A",
+      "energy": "high",
+      "lufs": -8.8,
+      "true_peak_dbtp": 0.3,
+      "duration_sec": 217.8,
+      "playlists": [
+        "Ship Sket · Window #1, Madrid (28 Nov 2026)"
+      ],
+      "added": "2026-11-29T11:25:16.623854"
+    },
+    "Richi - Eastside (SSSleaze Ed1t).flac": {
+      "artist": "Richi",
+      "title": "Eastside (SSSleaze Ed1t)",
+      "filename": "Richi - Eastside (SSSleaze Ed1t).flac",
+      "path": "/home/andreas/Music/Library/flac/Richi - Eastside (SSSleaze Ed1t).flac",
+      "bpm": 112.3,
+      "key": "F# minor",
+      "camelot": "11A",
+      "energy": "high",
+      "lufs": -10.0,
+      "true_peak_dbtp": 0.2,
+      "duration_sec": 166.0,
+      "playlists": [
+        "Ship Sket · Window #1, Madrid (28 Nov 2026)"
+      ],
+      "added": "2026-11-29T11:25:21.217910"
+    },
+    "Richie Brains - Tantrum.flac": {
+      "artist": "Richie Brains",
+      "title": "Tantrum",
+      "filename": "Richie Brains - Tantrum.flac",
+      "path": "/home/andreas/Music/Library/flac/Richie Brains - Tantrum.flac",
+      "bpm": 112.3,
+      "key": "F# minor",
+      "camelot": "11A",
+      "energy": "mid",
+      "lufs": -15.2,
+      "true_peak_dbtp": -3.9,
+      "duration_sec": 207.0,
+      "playlists": [
+        "Ship Sket · Window #1, Madrid (28 Nov 2026)"
+      ],
+      "added": "2026-11-29T11:31:13.303297"
+    },
+    "Tracey, BUFFIDOPTERA - Like You.flac": {
+      "artist": "Tracey, BUFFIDOPTERA",
+      "title": "Like You",
+      "filename": "Tracey, BUFFIDOPTERA - Like You.flac",
+      "path": "/home/andreas/Music/Library/flac/Tracey, BUFFIDOPTERA - Like You.flac",
+      "bpm": 112.3,
+      "key": "C minor",
+      "camelot": "5A",
+      "energy": "high",
+      "lufs": -14.1,
+      "true_peak_dbtp": -5.6,
+      "duration_sec": 130.0,
+      "playlists": [
+        "Ship Sket · Window #1, Madrid (28 Nov 2026)"
+      ],
+      "added": "2026-11-29T11:33:36.109638"
+    },
+    "Fimiguerrero - Yesterday.flac": {
+      "artist": "Fimiguerrero",
+      "title": "Yesterday",
+      "filename": "Fimiguerrero - Yesterday.flac",
+      "path": "/home/andreas/Music/Library/flac/Fimiguerrero - Yesterday.flac",
+      "bpm": 107.7,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "mid",
+      "lufs": -14.1,
+      "true_peak_dbtp": -5.2,
+      "duration_sec": 192.5,
+      "playlists": [
+        "Ship Sket · Window #1, Madrid (28 Nov 2026)"
+      ],
+      "added": "2026-11-29T11:37:03.001089"
+    },
+    "Vince Staples - Yeah Right.flac": {
+      "artist": "Vince Staples",
+      "title": "Yeah Right",
+      "filename": "Vince Staples - Yeah Right.flac",
+      "path": "/home/andreas/Music/Library/flac/Vince Staples - Yeah Right.flac",
+      "bpm": 117.5,
+      "key": "F# major",
+      "camelot": "2B",
+      "energy": "mid",
+      "lufs": -17.3,
+      "true_peak_dbtp": -4.4,
+      "duration_sec": 188.9,
+      "playlists": [
+        "Ship Sket · Window #1, Madrid (28 Nov 2026)"
+      ],
+      "added": "2026-11-29T11:40:25.384972"
+    },
+    "M1llionz, Tugz, SkengTrapMob, Mwoo - EXPERIENCE.flac": {
+      "artist": "M1llionz, Tugz, SkengTrapMob, Mwoo",
+      "title": "EXPERIENCE",
+      "filename": "M1llionz, Tugz, SkengTrapMob, Mwoo - EXPERIENCE.flac",
+      "path": "/home/andreas/Music/Library/flac/M1llionz, Tugz, SkengTrapMob, Mwoo - EXPERIENCE.flac",
+      "bpm": 143.6,
+      "key": "C minor",
+      "camelot": "5A",
+      "energy": "mid",
+      "lufs": -14.1,
+      "true_peak_dbtp": -1.9,
+      "duration_sec": 217.2,
+      "playlists": [
+        "Ship Sket · Window #1, Madrid (28 Nov 2026)"
+      ],
+      "added": "2026-11-29T11:44:17.193761"
+    },
+    "En_vy - Protocol.flac": {
+      "artist": "En:vy",
+      "title": "Protocol",
+      "filename": "En_vy - Protocol.flac",
+      "path": "/home/andreas/Music/Library/flac/En_vy - Protocol.flac",
+      "bpm": 139.7,
+      "key": "C# minor",
+      "camelot": "12A",
+      "energy": "high",
+      "lufs": -14.0,
+      "true_peak_dbtp": -5.2,
+      "duration_sec": 212.6,
+      "playlists": [
+        "Ship Sket · Window #1, Madrid (28 Nov 2026)"
+      ],
+      "added": "2026-11-29T11:48:04.618748"
+    },
+    "The Prodigy - Stand Up.flac": {
+      "artist": "The Prodigy",
+      "title": "Stand Up",
+      "filename": "The Prodigy - Stand Up.flac",
+      "path": "/home/andreas/Music/Library/flac/The Prodigy - Stand Up.flac",
+      "bpm": 99.4,
+      "key": "Db major",
+      "camelot": "3B",
+      "energy": "mid",
+      "lufs": -14.1,
+      "true_peak_dbtp": -4.2,
+      "duration_sec": 327.4,
+      "playlists": [
+        "Mashup sources"
+      ],
+      "added": "2026-12-04T17:50:08.955423"
+    },
+    "l0rna, Kabasaki - BLANCANIEVES.flac": {
+      "artist": "l0rna, Kabasaki",
+      "title": "BLANCANIEVES",
+      "filename": "l0rna, Kabasaki - BLANCANIEVES.flac",
+      "path": "/home/andreas/Music/Library/flac/l0rna, Kabasaki - BLANCANIEVES.flac",
+      "bpm": 103.4,
+      "key": "Ab major",
+      "camelot": "4B",
+      "energy": "mid",
+      "lufs": -14.1,
+      "true_peak_dbtp": -4.6,
+      "duration_sec": 113.0,
+      "playlists": [
+        "Mashup sources"
+      ],
+      "added": "2026-12-04T17:52:19.136282"
+    },
+    "Double 99 - Ripgroove.flac": {
+      "artist": "Double 99",
+      "title": "Ripgroove",
+      "filename": "Double 99 - Ripgroove.flac",
+      "path": "/home/andreas/Music/Library/flac/Double 99 - Ripgroove.flac",
+      "bpm": 129.2,
+      "key": "F minor",
+      "camelot": "4A",
+      "energy": "mid",
+      "lufs": -16.9,
+      "true_peak_dbtp": -4.9,
+      "duration_sec": 367.0,
+      "playlists": [
+        "Mashup sources"
+      ],
+      "added": "2026-12-06T16:35:30.734906"
+    },
+    "Artful Dodger, Romina Johnson - Moving Too Fast (Extended Mix).flac": {
+      "artist": "Artful Dodger, Romina Johnson",
+      "title": "Moving Too Fast (Extended Mix)",
+      "filename": "Artful Dodger, Romina Johnson - Moving Too Fast (Extended Mix).flac",
+      "path": "/home/andreas/Music/Library/flac/Artful Dodger, Romina Johnson - Moving Too Fast (Extended Mix).flac",
+      "bpm": 126.0,
+      "key": "B minor",
+      "camelot": "10A",
+      "energy": "mid",
+      "lufs": -17.6,
+      "true_peak_dbtp": -0.3,
+      "duration_sec": 388.2,
+      "playlists": [
+        "Mashup sources"
+      ],
+      "added": "2026-12-06T16:42:18.935266"
+    },
+    "Lorn - Anvil.flac": {
+      "artist": "Lorn",
+      "title": "Anvil",
+      "filename": "Lorn - Anvil.flac",
+      "path": "/home/andreas/Music/Library/flac/Lorn - Anvil.flac",
+      "bpm": 99.4,
+      "key": "F# minor",
+      "camelot": "11A",
+      "energy": "high",
+      "lufs": -11.0,
+      "true_peak_dbtp": 1.1,
+      "duration_sec": 209.3,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T06:46:36.225459"
+    },
+    "Fever Ray - If I Had a Heart.flac": {
+      "artist": "Fever Ray",
+      "title": "If I Had a Heart",
+      "filename": "Fever Ray - If I Had a Heart.flac",
+      "path": "/home/andreas/Music/Library/flac/Fever Ray - If I Had a Heart.flac",
+      "bpm": 84.7,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -10.4,
+      "true_peak_dbtp": -0.0,
+      "duration_sec": 228.4,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T06:50:40.262165"
+    },
+    "Burial - Archangel.flac": {
+      "artist": "Burial",
+      "title": "Archangel",
+      "filename": "Burial - Archangel.flac",
+      "path": "/home/andreas/Music/Library/flac/Burial - Archangel.flac",
+      "bpm": 136.0,
+      "key": "F minor",
+      "camelot": "4A",
+      "energy": "high",
+      "lufs": -10.9,
+      "true_peak_dbtp": 0.2,
+      "duration_sec": 238.4,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T06:54:59.736225"
+    },
+    "Burial - Untrue.flac": {
+      "artist": "Burial",
+      "title": "Untrue",
+      "filename": "Burial - Untrue.flac",
+      "path": "/home/andreas/Music/Library/flac/Burial - Untrue.flac",
+      "bpm": 63.8,
+      "key": "Bb major",
+      "camelot": "6B",
+      "energy": "high",
+      "lufs": -11.6,
+      "true_peak_dbtp": 0.8,
+      "duration_sec": 376.7,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T07:01:48.603566"
+    },
+    "Grouper - She Loves Me That Way.flac": {
+      "artist": "Grouper",
+      "title": "She Loves Me That Way",
+      "filename": "Grouper - She Loves Me That Way.flac",
+      "path": "/home/andreas/Music/Library/flac/Grouper - She Loves Me That Way.flac",
+      "bpm": 78.3,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "mid",
+      "lufs": -13.8,
+      "true_peak_dbtp": -0.4,
+      "duration_sec": 514.1,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T07:11:02.013163"
+    },
+    "Grouper - Vapor Trails.flac": {
+      "artist": "Grouper",
+      "title": "Vapor Trails",
+      "filename": "Grouper - Vapor Trails.flac",
+      "path": "/home/andreas/Music/Library/flac/Grouper - Vapor Trails.flac",
+      "bpm": 136.0,
+      "key": "D major",
+      "camelot": "10B",
+      "energy": "high",
+      "lufs": -12.7,
+      "true_peak_dbtp": -0.4,
+      "duration_sec": 544.5,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T07:20:46.563961"
+    },
+    "Juana Molina - Paraguaya.flac": {
+      "artist": "Juana Molina",
+      "title": "Paraguaya",
+      "filename": "Juana Molina - Paraguaya.flac",
+      "path": "/home/andreas/Music/Library/flac/Juana Molina - Paraguaya.flac",
+      "bpm": 129.2,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -13.6,
+      "true_peak_dbtp": -0.0,
+      "duration_sec": 223.7,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T07:24:44.908037"
+    },
+    "Juana Molina - Sin dones.flac": {
+      "artist": "Juana Molina",
+      "title": "Sin dones",
+      "filename": "Juana Molina - Sin dones.flac",
+      "path": "/home/andreas/Music/Library/flac/Juana Molina - Sin dones.flac",
+      "bpm": 114.8,
+      "key": "G major",
+      "camelot": "9B",
+      "energy": "high",
+      "lufs": -8.5,
+      "true_peak_dbtp": 0.3,
+      "duration_sec": 341.1,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T07:30:57.938142"
+    },
+    "Juana Molina - Astro de la luz segunda.flac": {
+      "artist": "Juana Molina",
+      "title": "Astro de la luz segunda",
+      "filename": "Juana Molina - Astro de la luz segunda.flac",
+      "path": "/home/andreas/Music/Library/flac/Juana Molina - Astro de la luz segunda.flac",
+      "bpm": 126.0,
+      "key": "D major",
+      "camelot": "10B",
+      "energy": "high",
+      "lufs": -11.9,
+      "true_peak_dbtp": -0.6,
+      "duration_sec": 359.2,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T07:37:22.852730"
+    },
+    "DR41D - Theory of One.flac": {
+      "artist": "DR41D",
+      "title": "Theory of One",
+      "filename": "DR41D - Theory of One.flac",
+      "path": "/home/andreas/Music/Library/flac/DR41D - Theory of One.flac",
+      "bpm": 117.5,
+      "key": "F minor",
+      "camelot": "4A",
+      "energy": "high",
+      "lufs": -12.5,
+      "true_peak_dbtp": 0.2,
+      "duration_sec": 285.0,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T07:42:30.266392"
+    },
+    "Tim Hecker - Monotony.flac": {
+      "artist": "Tim Hecker",
+      "title": "Monotony",
+      "filename": "Tim Hecker - Monotony.flac",
+      "path": "/home/andreas/Music/Library/flac/Tim Hecker - Monotony.flac",
+      "bpm": 123.0,
+      "key": "C minor",
+      "camelot": "5A",
+      "energy": "mid",
+      "lufs": -12.2,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 502.4,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T07:51:27.505527"
+    },
+    "Forest Swords - Raw Language.flac": {
+      "artist": "Forest Swords",
+      "title": "Raw Language",
+      "filename": "Forest Swords - Raw Language.flac",
+      "path": "/home/andreas/Music/Library/flac/Forest Swords - Raw Language.flac",
+      "bpm": 139.7,
+      "key": "D# minor",
+      "camelot": "2A",
+      "energy": "mid",
+      "lufs": -12.2,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 268.2,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T07:56:17.823444"
+    },
+    "Forest Swords - Friend, You Will Never Learn.flac": {
+      "artist": "Forest Swords",
+      "title": "Friend, You Will Never Learn",
+      "filename": "Forest Swords - Friend, You Will Never Learn.flac",
+      "path": "/home/andreas/Music/Library/flac/Forest Swords - Friend, You Will Never Learn.flac",
+      "bpm": 147.7,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "mid",
+      "lufs": -12.5,
+      "true_peak_dbtp": -0.7,
+      "duration_sec": 492.1,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T08:05:05.239267"
+    },
+    "Holly Herndon - Eternal.flac": {
+      "artist": "Holly Herndon",
+      "title": "Eternal",
+      "filename": "Holly Herndon - Eternal.flac",
+      "path": "/home/andreas/Music/Library/flac/Holly Herndon - Eternal.flac",
+      "bpm": 112.3,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "high",
+      "lufs": -9.1,
+      "true_peak_dbtp": 0.4,
+      "duration_sec": 285.1,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T08:10:18.523881"
+    },
+    "Holly Herndon - Fear, Uncertainty, Doubt.flac": {
+      "artist": "Holly Herndon",
+      "title": "Fear, Uncertainty, Doubt",
+      "filename": "Holly Herndon - Fear, Uncertainty, Doubt.flac",
+      "path": "/home/andreas/Music/Library/flac/Holly Herndon - Fear, Uncertainty, Doubt.flac",
+      "bpm": 126.0,
+      "key": "D# minor",
+      "camelot": "2A",
+      "energy": "mid",
+      "lufs": -12.2,
+      "true_peak_dbtp": -0.4,
+      "duration_sec": 191.4,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T08:13:45.444603"
+    },
+    "Lucrecia Dalt - divina.flac": {
+      "artist": "Lucrecia Dalt",
+      "title": "divina",
+      "filename": "Lucrecia Dalt - divina.flac",
+      "path": "/home/andreas/Music/Library/flac/Lucrecia Dalt - divina.flac",
+      "bpm": 99.4,
+      "key": "A major",
+      "camelot": "11B",
+      "energy": "high",
+      "lufs": -11.2,
+      "true_peak_dbtp": 0.4,
+      "duration_sec": 253.3,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T08:18:23.048680"
+    },
+    "Lucrecia Dalt - La desmesura.flac": {
+      "artist": "Lucrecia Dalt",
+      "title": "La desmesura",
+      "filename": "Lucrecia Dalt - La desmesura.flac",
+      "path": "/home/andreas/Music/Library/flac/Lucrecia Dalt - La desmesura.flac",
+      "bpm": 126.0,
+      "key": "C major",
+      "camelot": "8B",
+      "energy": "high",
+      "lufs": -8.7,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 225.7,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T08:22:30.955693"
+    },
+    "Deathprod - Dead People's Things.flac": {
+      "artist": "Deathprod",
+      "title": "Dead People's Things",
+      "filename": "Deathprod - Dead People's Things.flac",
+      "path": "/home/andreas/Music/Library/flac/Deathprod - Dead People's Things.flac",
+      "bpm": 126.0,
+      "key": "C minor",
+      "camelot": "5A",
+      "energy": "mid",
+      "lufs": -18.1,
+      "true_peak_dbtp": -3.9,
+      "duration_sec": 1115.0,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T08:43:25.666661"
+    },
+    "Oneohtrix Point Never - Chrome Country.flac": {
+      "artist": "Oneohtrix Point Never",
+      "title": "Chrome Country",
+      "filename": "Oneohtrix Point Never - Chrome Country.flac",
+      "path": "/home/andreas/Music/Library/flac/Oneohtrix Point Never - Chrome Country.flac",
+      "bpm": 123.0,
+      "key": "Eb major",
+      "camelot": "5B",
+      "energy": "mid",
+      "lufs": -11.9,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 305.3,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T08:48:56.190626"
+    },
+    "Forest Swords - Butterfly Effect.flac": {
+      "artist": "Forest Swords",
+      "title": "Butterfly Effect",
+      "filename": "Forest Swords - Butterfly Effect.flac",
+      "path": "/home/andreas/Music/Library/flac/Forest Swords - Butterfly Effect.flac",
+      "bpm": 89.1,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -8.8,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 211.7,
+      "playlists": [
+        "Nuestra Parte de Noche - Soundtrack"
+      ],
+      "added": "2026-12-11T08:52:47.388091"
+    },
+    "Yu Su - Watermelon Woman (Dub).flac": {
+      "artist": "Yu Su",
+      "title": "Watermelon Woman (Dub)",
+      "filename": "Yu Su - Watermelon Woman (Dub).flac",
+      "path": "/home/andreas/Music/Library/flac/Yu Su - Watermelon Woman (Dub).flac",
+      "bpm": 99.4,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "mid",
+      "lufs": -15.7,
+      "true_peak_dbtp": -1.3,
+      "duration_sec": 255.5,
+      "playlists": [
+        "Singles"
+      ],
+      "added": "2026-12-13T08:49:42.165851"
+    },
+    "Grupo Niche - Algo Que Se Quede.flac": {
+      "artist": "Grupo Niche",
+      "title": "Algo Que Se Quede",
+      "filename": "Grupo Niche - Algo Que Se Quede.flac",
+      "path": "/home/andreas/Music/Library/flac/Grupo Niche - Algo Que Se Quede.flac",
+      "bpm": 139.7,
+      "key": "D major",
+      "camelot": "10B",
+      "energy": "high",
+      "lufs": -8.0,
+      "true_peak_dbtp": 0.6,
+      "duration_sec": 220.1,
+      "playlists": [
+        "Dance Dojo Slow Salsa"
+      ],
+      "added": "2026-12-15T11:08:43.433274"
+    },
+    "Maite Hontelé, Herencia de Timbiqui - Nochecita.flac": {
+      "artist": "Maite Hontelé, Herencia de Timbiqui",
+      "title": "Nochecita",
+      "filename": "Maite Hontelé, Herencia de Timbiqui - Nochecita.flac",
+      "path": "/home/andreas/Music/Library/flac/Maite Hontelé, Herencia de Timbiqui - Nochecita.flac",
+      "bpm": 152.0,
+      "key": "F minor",
+      "camelot": "4A",
+      "energy": "mid",
+      "lufs": -13.0,
+      "true_peak_dbtp": 0.2,
+      "duration_sec": 338.8,
+      "playlists": [
+        "Dance Dojo Slow Salsa"
+      ],
+      "added": "2026-12-15T11:14:40.080667"
+    },
+    "Habana con kola - Vente Negra.flac": {
+      "artist": "Habana con kola",
+      "title": "Vente Negra",
+      "filename": "Habana con kola - Vente Negra.flac",
+      "path": "/home/andreas/Music/Library/flac/Habana con kola - Vente Negra.flac",
+      "bpm": 84.7,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "high",
+      "lufs": -8.2,
+      "true_peak_dbtp": 1.7,
+      "duration_sec": 239.0,
+      "playlists": [
+        "Dance Dojo Slow Salsa"
+      ],
+      "added": "2026-12-15T11:18:54.119693"
+    },
+    "Dj Ricky Campanelli, Jimmy Bosch - Échale Madera.flac": {
+      "artist": "Dj Ricky Campanelli, Jimmy Bosch",
+      "title": "Échale Madera",
+      "filename": "Dj Ricky Campanelli, Jimmy Bosch - Échale Madera.flac",
+      "path": "/home/andreas/Music/Library/flac/Dj Ricky Campanelli, Jimmy Bosch - Échale Madera.flac",
+      "bpm": 114.8,
+      "key": "E major",
+      "camelot": "12B",
+      "energy": "mid",
+      "lufs": -11.9,
+      "true_peak_dbtp": 1.0,
+      "duration_sec": 381.2,
+      "playlists": [
+        "Dance Dojo Slow Salsa"
+      ],
+      "added": "2026-12-15T11:25:35.729291"
+    },
+    "Grupo Galé - Que No Se Muera el Montuno.flac": {
+      "artist": "Grupo Galé",
+      "title": "Que No Se Muera el Montuno",
+      "filename": "Grupo Galé - Que No Se Muera el Montuno.flac",
+      "path": "/home/andreas/Music/Library/flac/Grupo Galé - Que No Se Muera el Montuno.flac",
+      "bpm": 103.4,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "high",
+      "lufs": -10.7,
+      "true_peak_dbtp": 0.8,
+      "duration_sec": 302.4,
+      "playlists": [
+        "Dance Dojo Slow Salsa"
+      ],
+      "added": "2026-12-15T11:30:55.217973"
+    },
+    "Nino Segarra - Entre La Espada y La Pared.flac": {
+      "artist": "Nino Segarra",
+      "title": "Entre La Espada y La Pared",
+      "filename": "Nino Segarra - Entre La Espada y La Pared.flac",
+      "path": "/home/andreas/Music/Library/flac/Nino Segarra - Entre La Espada y La Pared.flac",
+      "bpm": 103.4,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -10.2,
+      "true_peak_dbtp": 0.5,
+      "duration_sec": 262.1,
+      "playlists": [
+        "Dance Dojo Slow Salsa"
+      ],
+      "added": "2026-12-15T11:35:39.011163"
+    },
+    "Vientos Del Caribe - Careless Whisper (Salsa Cover Version).flac": {
+      "artist": "Vientos Del Caribe",
+      "title": "Careless Whisper (Salsa Cover Version)",
+      "filename": "Vientos Del Caribe - Careless Whisper (Salsa Cover Version).flac",
+      "path": "/home/andreas/Music/Library/flac/Vientos Del Caribe - Careless Whisper (Salsa Cover Version).flac",
+      "bpm": 117.5,
+      "key": "F minor",
+      "camelot": "4A",
+      "energy": "high",
+      "lufs": -7.9,
+      "true_peak_dbtp": 0.4,
+      "duration_sec": 211.8,
+      "playlists": [
+        "Dance Dojo Slow Salsa"
+      ],
+      "added": "2026-12-15T11:39:25.981584"
+    },
+    "Grupo Niche - Rupelto Mena.flac": {
+      "artist": "Grupo Niche",
+      "title": "Rupelto Mena",
+      "filename": "Grupo Niche - Rupelto Mena.flac",
+      "path": "/home/andreas/Music/Library/flac/Grupo Niche - Rupelto Mena.flac",
+      "bpm": 117.5,
+      "key": "E major",
+      "camelot": "12B",
+      "energy": "mid",
+      "lufs": -13.8,
+      "true_peak_dbtp": 0.6,
+      "duration_sec": 287.0,
+      "playlists": [
+        "Dance Dojo Slow Salsa"
+      ],
+      "added": "2026-12-15T11:44:39.108721"
     }
   },
-  "updated": "2026-11-09T13:45:27.451398"
+  "updated": "2026-12-15T11:44:39.108769"
 }
