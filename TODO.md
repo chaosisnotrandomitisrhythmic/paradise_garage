@@ -39,6 +39,7 @@ Tracks to record & ingest:
 Unmatched gaps: ~27:20–31:30, ~41:40–47:50, ~49:00–53:40 (likely obscure/unreleased edits)
 
 Once recorded, run `pg ingest <file.flac>` to analyze and add to catalog.
+- Traktor (MacBook Air): try the Blancanieves x Stand Up mashup there with Traktor's own stem separation, compare against our LALAL render. Parked 2026-12-09, his call when.
 
 ## Room Acoustics
 

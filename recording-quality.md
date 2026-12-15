@@ -203,3 +203,10 @@ Higher engine rates have two more advantages:
 - In the club, your files play on CDJ-3000s at 96 kHz with Pioneer's processing. Whatever you prepare at home, the booth does its own conversion.
 - The cleanest chain from your side is the one already planned: a bit-exact 44.1 kHz / 24-bit FLAC in the library (no extra conversion when recording), plus a 96 kHz engine at home.
 - Nothing published shows Traktor or rekordbox to be audibly cleaner than a well-set Mixxx. The sweep test, run on a CDJ-3000 as well (USB in, record the mixer's digital out), would settle it.
+
+## His DDJ-FLX10 vs the club CDJ-3000 (6 Dec)
+
+- The **DDJ-FLX10** is a controller. rekordbox or Serato on the computer does all the playback, pitching and keylock, and the FLX10 only supplies the sound card. Spec sources list that card as **24-bit/44.1 kHz** ([MusicRadar review](https://musicradar.com/reviews/pioneer-ddj-flx10-review)).
+- With the FLX10, a pitched track is therefore processed at **44.1 kHz** by the software's undocumented resampler. At that rate, any artefacts from a cheap pitch method fall straight into the audible band.
+- The **CDJ-3000** does the same job inside its own **96 kHz / 32-bit float** engine.
+- At 0 % pitch both play the file untouched. When you beatmatch, the CDJ-3000 has more headroom on paper. Neither maker publishes its method, so only a recorded A/B test of the same track at, say, +3 % would show an audible difference.
