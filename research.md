@@ -15,6 +15,7 @@ Music-related research, listening guides, and tracklists. A dump.
 - [Ship Sket — Window #1, Madrid, 28 Nov 2026]({{ '/ship-sket-window-2026' | relative_url }}) — a study set taken apart from a phone recording: ten tracks named in 42 minutes, UK and US rap next to bass-heavy club tracks at 160 and then 140 BPM, with each track's original tempo, pitch and key and a note on every artist.
 
 - [Sauce — A Salsa Set]({{ '/sauce-set' | relative_url }}) — 40 tracks from Ana Cuna's *Sauce* playlist, Cuban son to Fania New York to a boogaloo room, with what the tempo analysis says about blending salsa (half-time BPMs, live-band drift, clave). Companion: [Sauce — Mixing Drills]({{ '/sauce-drills' | relative_url }}), fifteen two-deck exercises from the hard-stop cut to the door into house.
+- [Faye Wong 王菲]({{ '/faye-wong' | relative_url }}) — artist page: career, studio albums, covers and connections, and a 34-song [Spotify playlist](https://open.spotify.com/playlist/1hHP7GPouhVD0jYQZYfo8k) from 1992 to the surprise 2026 EP.
 
 ## Interviews
 
