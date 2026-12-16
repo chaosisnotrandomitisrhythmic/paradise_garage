@@ -11,14 +11,60 @@ Started 16 December 2026. Two goals: clean and protect the record, then digitize
 
 ## The record
 
-Bagarre, *Circus*, Carnaby TXS 3258, Spain 1982, white-label promo. "Lemonsweet" opens side 1 and the Disco-Versión closes side 2.
+Bagarre, *Circus*, Carnaby TXS 3258, Spain 1982, white-label promo. Everything in this section was read from ten photos taken on 16 December 2026 (`IMG_1767`–`IMG_1777`, no `IMG_1775`), kept in the shared `photos` folder.
+
+### Tracklist and credits
+
+| Side | Track | Writers | Producers |
+|---|---|---|---|
+| 1 | Lemonsweet | Fontana / Ann O'Rack / Zanaboni | Puzzolu, Ricoveri, Tamagno, Zanaboni |
+| 1 | Little Ladies | Ricoveri / Zanaboni | Puzzolu, Ricoveri, Tamagno, Zanaboni |
+| 1 | Circus Is Gone | Ricoveri / Zanaboni | Puzzolu, Ricoveri, Tamagno, Zanaboni |
+| 1 | Dirty Love | Puzzolu | Puzzolu, Ricoveri, Tamagno, Zanaboni |
+| 2 | No Toys | Puzzolu | Puzzolu, Ricoveri, Tamagno |
+| 2 | For Your Pleasure | Puzzolu | Puzzolu, Tamagno |
+| 2 | Lemonsweet (Disco-Versión) | Fontana / Ann O'Rack / Zanaboni | Puzzolu, Ricoveri, Tamagno, Zanaboni |
+
+The back cover prints "Ricover" for Ricoveri in the last credit. No track times are printed anywhere in the photos.
+
+### Identifiers
+
+| Field | Value | Where |
+|---|---|---|
+| Label, catalogue number | Carnaby, TXS 3258 | Cover and both labels |
+| Side codes | ESSC-2445 (side 1), ESSC-2446 (side 2) | Labels |
+| Depósito legal | M-32560-1982 | Side 1 label |
+| Speed, sound | 33 r.p.m., Estéreo | Labels |
+| Promo text | "Disco promocional · Prohibida su venta" | Both labels |
+| Rights society | B.I.E.M. | Labels |
+| Original label | CGD; "Es una grabación original de CGD Messaggerie Musicali spa/Italia" | Labels; same credit on the back cover |
+| Copyright | (P) 1982, CGD Messaggerie Musicali spa/Italia | Labels |
+| Distributor | Discos Columbia, S.A., Av. Madroños 27, Madrid-33 | Side 1 rim, back cover box |
+| Manufacturer | Iberofón, S.A., Permiso 5854 | Side 2 rim |
+| Label printer | "Imp. L. Met. n.º 856" | Side 2 rim |
+| Back cover mark | 7 in a circle, top left | Back cover |
+| Run-out, side 2 | Hand-etched "TXS 325…"; the rest is lost in shadow | Run-out groove |
+| Run-out, side 1 | Nothing legible | Run-out groove |
+
+Two lines of dark blue print on the back cover are barely legible. Bottom left looks like an edition credit to Discos Columbia, Madrid-33. Bottom right starts "Imprime:" and names the cover printer, perhaps "Mounograf" or similar. **To do:** read both lines and both run-outs with a torch held low. Discogs uses the run-outs to tell pressings apart.
+
+### Artwork
+
+Front: a man built from stacked red, white and green shapes and a ballerina in a fan-shaped tutu on black, with a grey elephant at the right edge. The back repeats it in grey with the tracklist. No designer is credited in the legible print.
+
+### Condition
 
 | Part | What the photos show |
 |---|---|
-| Vinyl | Dust and light marks on both sides. No obvious deep scratch, but photos miss a lot. |
-| Labels | Light foxing, small nick on side 2 |
-| Cover | Creased right edge on the front; surface loss and worn edges on the back |
-| Inner sleeve | Badly torn |
+| Vinyl, side 1 | Dust and fibres, scuffs near the run-out, faint hairlines. No obvious deep scratch. |
+| Vinyl, side 2 | Much dust, small marks in the run-out area. No obvious deep scratch. |
+| Label, side 1 | Brown stain above the centre hole, small nick beside it, light foxing |
+| Label, side 2 | Short tear or chip in the paper right of the centre hole, light foxing |
+| Cover, front | Glossy and bright. Creases at the right edge by the elephant, worn corners, light scuffs upper left |
+| Cover, back | Paper loss in several spots, most on the man's belt and the tutu; chipped top and bottom edges; creases and blue-white marks at the right edge; bent bottom-left corner |
+| Inner sleeve | Plain white paper with a centre hole. Long tears from the opening to the centre on one side, torn centre on the other, brown spots, creases |
+
+Provisional grade from photos: vinyl VG+, cover VG, inner sleeve Poor. Photos cannot show groove wear, so the grade waits for a listen.
 
 The library already holds the Disco-Version as a SoundCloud capture: 6:20, -22.7 LUFS. It is the reference to beat.
 
@@ -116,6 +162,7 @@ Subfolders: `photos`, `raw`, `bitwig`, `renders`. Audio never goes into git: the
 
 - [ ] Buy brush, inner and outer sleeves, stylus brush
 - [ ] Decide: Knosti or a shop wash
+- [ ] Read both run-outs and the blue print on the back cover
 - [ ] Clean, re-sleeve, listen, note the damage with times
 - [ ] Update Bitwig on the mini
 - [ ] Record two takes of side 2, raw
