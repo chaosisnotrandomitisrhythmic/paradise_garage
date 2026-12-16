@@ -38,6 +38,10 @@ A DJ/live-jam desk build inspired by the Paradise Garage, Barco Sound House Madr
     <strong>Traktor + Kaossilator</strong>
     <span>Single-laptop signal flow, MIDI clock sync, and three integration patterns</span>
   </a>
+  <a href="{{ '/vinyl-restoration' | relative_url }}" class="page-card">
+    <strong>Vinyl Restoration</strong>
+    <span>Bagarre's Lemonsweet: clean the record, digitize it, improve it in Bitwig</span>
+  </a>
 </div>
 
 ## Budget Summary
