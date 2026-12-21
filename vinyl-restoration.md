@@ -111,7 +111,7 @@ Technics into a **phono** channel of the Xone:96, then USB to the laptop or the 
 
 1. Record in Bitwig at **96 kHz, 24-bit or higher**. Clicks stay shorter and easier to separate at a high rate.
 2. Set EQ flat and filters off. Keep peaks around -6 dBFS.
-3. Check with a test recording whether the USB feed sits before or after gain, EQ and fader. The manual could not be read when this was written.
+3. Answered by test on 2026-12-20: the USB feed sits after the channel GAIN and before the fader and the master. GAIN is the only level control for the recording.
 4. Record all of side 2 in one take, with a few seconds of silent groove before the music. That noise is useful as a noise profile.
 5. Make two takes. Dust clicks may move between takes; scratches stay, so a clean moment in one can patch the other.
 6. Keep the raw file untouched. Every experiment starts from a copy.
@@ -157,6 +157,37 @@ Subfolders: `photos`, `raw`, `bitwig`, `renders`. Audio never goes into git: the
 - **Collect and save** in Bitwig, so the project carries its own audio.
 - **Use Bitwig's own devices** where possible. A plug-in on one machine is missing on the other.
 - **Match versions.** On 16 December the laptop had 6.1.10 and the mini 6.1.7. Update the mini first.
+
+## First rip: 20 and 21 December 2026
+
+Side 2 was recorded once before washing, and *Lemonsweet* is in the library as the vinyl version.
+
+**How it was recorded**
+
+- `vinyl-take rec NAME` (in `~/Music/Library/restoration/`, shared by Syncthing) records the turntable's stereo pair from the Xone:96 straight from ALSA at 96 kHz, 32 bit, past PipeWire, which is fixed at 48 kHz. `vinyl-panel` shows the level in a second pane.
+- The record arrives on USB 3/4. The master mix is on USB 11/12.
+- Channel GAIN at its minimum gave music peaks of -3 to -5 dBFS. Only the needle drop and a few scratch pops clipped.
+- The Xone dropped off USB twice without being touched. Try another cable or port before the next take, and check the take's length afterwards: `vinyl-take` does not notice a drop.
+
+**What the take showed**
+
+- Hum is negligible. The left channel was 1.2 dB louder than the right.
+- The vinyl has clearly more treble than the SoundCloud copy, which stops at 16 kHz.
+- It runs about 0.5 % slower than the SoundCloud copy, so roughly 135 BPM against 136. Which of the two is at true speed is not known.
+- A rough detector counted about 740 loud clicks in the track.
+
+**What was done to it**
+
+1. High-pass at 18 Hz and ffmpeg `adeclick` with threshold 3. Threshold 2 removed more clicks and took 1 dB off the hi-hats; threshold 3 leaves them within 0.3 dB and removes about six in ten loud clicks. Some crackle stays on purpose.
+2. Channels balanced, start and end trimmed, +5.9 dB into a limiter at -1 dB that touched 0.07 % of the samples. Result: -13.1 LUFS.
+3. Rendered at 48 kHz, 24 bit, into `flac/` under the old file name with `pg ingest --source vinyl`. The SoundCloud copy is kept in `restoration/bagarre-circus/reference/`.
+4. Mixxx had no cues for the track. Its 136 BPM grid was cleared so that Mixxx analyses the new audio.
+
+**Next**
+
+- Rip the rest of the record and try *Lemonsweet* in a mix.
+- Check the new beat grid by ear.
+- Wash the record and record side 2 again to hear what cleaning changes.
 
 ## Checklist
 
