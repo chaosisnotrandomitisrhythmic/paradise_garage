@@ -1657,14 +1657,14 @@
       "artist": "Bagarre",
       "title": "Lemonsweet (Disco-Version)",
       "filename": "Bagarre - Lemonsweet (Disco-Version).flac",
-      "path": "/Users/chaosisnotrandomitisrythmic/Music/Library/flac/Bagarre - Lemonsweet (Disco-Version).flac",
-      "bpm": 136.0,
+      "path": "/home/andreas/Music/Library/flac/Bagarre - Lemonsweet (Disco-Version).flac",
+      "bpm": 133.9,
       "key": "F# major",
       "camelot": "2B",
-      "energy": "low",
-      "lufs": -22.7,
-      "true_peak_dbtp": -7.3,
-      "duration_sec": 380.0,
+      "energy": "mid",
+      "lufs": -13.1,
+      "true_peak_dbtp": -0.7,
+      "duration_sec": 376.2,
       "playlists": [
         "SoundCloud"
       ],
@@ -4066,7 +4066,8 @@
       "true_peak_dbtp": -0.5,
       "duration_sec": 238.1,
       "playlists": [
-        "Feudal 2026"
+        "Feudal 2026",
+        "The Fall for the dance floor"
       ],
       "added": "2026-07-27T10:45:31.762133"
     },
@@ -10954,7 +10955,1384 @@
         "Dance Dojo Slow Salsa"
       ],
       "added": "2026-12-15T11:44:39.108721"
+    },
+    "Wayne Smith - Walk Like Granny.flac": {
+      "artist": "Wayne Smith",
+      "title": "Walk Like Granny",
+      "filename": "Wayne Smith - Walk Like Granny.flac",
+      "path": "/home/andreas/Music/Library/flac/Wayne Smith - Walk Like Granny.flac",
+      "bpm": 166.7,
+      "key": "Bb major",
+      "camelot": "6B",
+      "energy": "high",
+      "lufs": -9.9,
+      "true_peak_dbtp": 0.3,
+      "duration_sec": 258.0,
+      "playlists": [
+        "Wayne Smith Sleng Teng"
+      ],
+      "added": "2026-12-18T11:00:33.338851"
+    },
+    "Wayne Smith - Under Me Sleng Teng.flac": {
+      "artist": "Wayne Smith",
+      "title": "Under Me Sleng Teng",
+      "filename": "Wayne Smith - Under Me Sleng Teng.flac",
+      "path": "/home/andreas/Music/Library/flac/Wayne Smith - Under Me Sleng Teng.flac",
+      "bpm": 161.5,
+      "key": "D major",
+      "camelot": "10B",
+      "energy": "high",
+      "lufs": -8.9,
+      "true_peak_dbtp": 0.4,
+      "duration_sec": 250.7,
+      "playlists": [
+        "Wayne Smith Sleng Teng"
+      ],
+      "added": "2026-12-18T11:05:16.346705"
+    },
+    "Ofra Haza - Im Nin'alu.flac": {
+      "artist": "Ofra Haza",
+      "title": "Im Nin'alu",
+      "filename": "Ofra Haza - Im Nin'alu.flac",
+      "path": "/home/andreas/Music/Library/flac/Ofra Haza - Im Nin'alu.flac",
+      "bpm": 110.0,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "mid",
+      "lufs": -15.4,
+      "true_peak_dbtp": -0.3,
+      "duration_sec": 318.2,
+      "playlists": [
+        "Yemen"
+      ],
+      "added": "2026-12-22T13:18:39.368839"
+    },
+    "Ofra Haza - Yachilvi Veyachali.flac": {
+      "artist": "Ofra Haza",
+      "title": "Yachilvi Veyachali",
+      "filename": "Ofra Haza - Yachilvi Veyachali.flac",
+      "path": "/home/andreas/Music/Library/flac/Ofra Haza - Yachilvi Veyachali.flac",
+      "bpm": 136.0,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "mid",
+      "lufs": -13.2,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 207.4,
+      "playlists": [
+        "Yemen"
+      ],
+      "added": "2026-12-22T13:22:20.329088"
+    },
+    "Ofra Haza - A 'Salk.flac": {
+      "artist": "Ofra Haza",
+      "title": "A 'Salk",
+      "filename": "Ofra Haza - A 'Salk.flac",
+      "path": "/home/andreas/Music/Library/flac/Ofra Haza - A 'Salk.flac",
+      "bpm": 147.7,
+      "key": "D major",
+      "camelot": "10B",
+      "energy": "mid",
+      "lufs": -14.4,
+      "true_peak_dbtp": -0.7,
+      "duration_sec": 285.2,
+      "playlists": [
+        "Yemen"
+      ],
+      "added": "2026-12-22T13:27:21.043496"
+    },
+    "Ofra Haza - Tzur Mentati_Se'i Yona_Sapri Tama.flac": {
+      "artist": "Ofra Haza",
+      "title": "Tzur Mentati_Se'i Yona_Sapri Tama",
+      "filename": "Ofra Haza - Tzur Mentati_Se'i Yona_Sapri Tama.flac",
+      "path": "/home/andreas/Music/Library/flac/Ofra Haza - Tzur Mentati_Se'i Yona_Sapri Tama.flac",
+      "bpm": 172.3,
+      "key": "Db major",
+      "camelot": "3B",
+      "energy": "mid",
+      "lufs": -14.0,
+      "true_peak_dbtp": -0.0,
+      "duration_sec": 344.5,
+      "playlists": [
+        "Yemen"
+      ],
+      "added": "2026-12-22T13:33:22.439138"
+    },
+    "Ofra Haza - Galbi.flac": {
+      "artist": "Ofra Haza",
+      "title": "Galbi",
+      "filename": "Ofra Haza - Galbi.flac",
+      "path": "/home/andreas/Music/Library/flac/Ofra Haza - Galbi.flac",
+      "bpm": 166.7,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "mid",
+      "lufs": -14.2,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 254.6,
+      "playlists": [
+        "Yemen"
+      ],
+      "added": "2026-12-22T13:37:51.317998"
+    },
+    "Ofra Haza - Ode Le-Eli.flac": {
+      "artist": "Ofra Haza",
+      "title": "Ode Le-Eli",
+      "filename": "Ofra Haza - Ode Le-Eli.flac",
+      "path": "/home/andreas/Music/Library/flac/Ofra Haza - Ode Le-Eli.flac",
+      "bpm": 152.0,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "mid",
+      "lufs": -13.6,
+      "true_peak_dbtp": 0.0,
+      "duration_sec": 211.9,
+      "playlists": [
+        "Yemen"
+      ],
+      "added": "2026-12-22T13:41:36.737980"
+    },
+    "Ofra Haza - Lefelach Harimon.flac": {
+      "artist": "Ofra Haza",
+      "title": "Lefelach Harimon",
+      "filename": "Ofra Haza - Lefelach Harimon.flac",
+      "path": "/home/andreas/Music/Library/flac/Ofra Haza - Lefelach Harimon.flac",
+      "bpm": 178.2,
+      "key": "Db major",
+      "camelot": "3B",
+      "energy": "mid",
+      "lufs": -14.0,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 308.0,
+      "playlists": [
+        "Yemen"
+      ],
+      "added": "2026-12-22T13:47:01.173967"
+    },
+    "Ofra Haza - Ayelet Chen.flac": {
+      "artist": "Ofra Haza",
+      "title": "Ayelet Chen",
+      "filename": "Ofra Haza - Ayelet Chen.flac",
+      "path": "/home/andreas/Music/Library/flac/Ofra Haza - Ayelet Chen.flac",
+      "bpm": 112.3,
+      "key": "C minor",
+      "camelot": "5A",
+      "energy": "mid",
+      "lufs": -13.7,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 390.2,
+      "playlists": [
+        "Yemen"
+      ],
+      "added": "2026-12-22T13:53:49.677276"
+    },
+    "Ofra Haza, Izhar Ashdot - Im Nin'alu ((Played in Full Mix) (7\" English Mix)).flac": {
+      "artist": "Ofra Haza, Izhar Ashdot",
+      "title": "Im Nin'alu ((Played in Full Mix) (7\" English Mix))",
+      "filename": "Ofra Haza, Izhar Ashdot - Im Nin'alu ((Played in Full Mix) (7\" English Mix)).flac",
+      "path": "/home/andreas/Music/Library/flac/Ofra Haza, Izhar Ashdot - Im Nin'alu ((Played in Full Mix) (7\" English Mix)).flac",
+      "bpm": 90.7,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -15.7,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 247.4,
+      "playlists": [
+        "Yemen"
+      ],
+      "added": "2026-12-22T13:58:11.429190"
+    },
+    "Ofra Haza, Izhar Ashdot - Im Nin'alu (Played In Full - Extended Mix).flac": {
+      "artist": "Ofra Haza, Izhar Ashdot",
+      "title": "Im Nin'alu (Played In Full - Extended Mix)",
+      "filename": "Ofra Haza, Izhar Ashdot - Im Nin'alu (Played In Full - Extended Mix).flac",
+      "path": "/home/andreas/Music/Library/flac/Ofra Haza, Izhar Ashdot - Im Nin'alu (Played In Full - Extended Mix).flac",
+      "bpm": 89.1,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -15.6,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 402.0,
+      "playlists": [
+        "Yemen"
+      ],
+      "added": "2026-12-22T14:05:14.930635"
+    },
+    "Ofra Haza - Galbi (12\" Long Version).flac": {
+      "artist": "Ofra Haza",
+      "title": "Galbi (12\" Long Version)",
+      "filename": "Ofra Haza - Galbi (12\" Long Version).flac",
+      "path": "/home/andreas/Music/Library/flac/Ofra Haza - Galbi (12\" Long Version).flac",
+      "bpm": 94.0,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "mid",
+      "lufs": -16.5,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 442.7,
+      "playlists": [
+        "Yemen"
+      ],
+      "added": "2026-12-22T14:12:57.160170"
+    },
+    "Von Südenfed, Mark E. Smith, Mouse On Mars - Fledermaus Can't Get It.flac": {
+      "artist": "Von Südenfed, Mark E. Smith, Mouse On Mars",
+      "title": "Fledermaus Can't Get It",
+      "filename": "Von Südenfed, Mark E. Smith, Mouse On Mars - Fledermaus Can't Get It.flac",
+      "path": "/home/andreas/Music/Library/flac/Von Südenfed, Mark E. Smith, Mouse On Mars - Fledermaus Can't Get It.flac",
+      "bpm": 126.0,
+      "key": "F# minor",
+      "camelot": "11A",
+      "energy": "high",
+      "lufs": -8.1,
+      "true_peak_dbtp": 0.9,
+      "duration_sec": 236.5,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T14:17:16.712996"
+    },
+    "Von Südenfed, Mark E. Smith, Mouse On Mars - The Rhinohead.flac": {
+      "artist": "Von Südenfed, Mark E. Smith, Mouse On Mars",
+      "title": "The Rhinohead",
+      "filename": "Von Südenfed, Mark E. Smith, Mouse On Mars - The Rhinohead.flac",
+      "path": "/home/andreas/Music/Library/flac/Von Südenfed, Mark E. Smith, Mouse On Mars - The Rhinohead.flac",
+      "bpm": 126.0,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -7.1,
+      "true_peak_dbtp": 0.6,
+      "duration_sec": 256.4,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T14:21:48.336396"
+    },
+    "Von Südenfed, Mark E. Smith, Mouse On Mars - Flooded.flac": {
+      "artist": "Von Südenfed, Mark E. Smith, Mouse On Mars",
+      "title": "Flooded",
+      "filename": "Von Südenfed, Mark E. Smith, Mouse On Mars - Flooded.flac",
+      "path": "/home/andreas/Music/Library/flac/Von Südenfed, Mark E. Smith, Mouse On Mars - Flooded.flac",
+      "bpm": 132.5,
+      "key": "F minor",
+      "camelot": "4A",
+      "energy": "high",
+      "lufs": -10.1,
+      "true_peak_dbtp": 1.1,
+      "duration_sec": 286.8,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T14:26:51.597727"
+    },
+    "Von Südenfed, Mark E. Smith, Mouse On Mars - Family Feud.flac": {
+      "artist": "Von Südenfed, Mark E. Smith, Mouse On Mars",
+      "title": "Family Feud",
+      "filename": "Von Südenfed, Mark E. Smith, Mouse On Mars - Family Feud.flac",
+      "path": "/home/andreas/Music/Library/flac/Von Südenfed, Mark E. Smith, Mouse On Mars - Family Feud.flac",
+      "bpm": 99.4,
+      "key": "C minor",
+      "camelot": "5A",
+      "energy": "high",
+      "lufs": -9.3,
+      "true_peak_dbtp": 1.7,
+      "duration_sec": 268.4,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T14:31:34.821865"
+    },
+    "Von Südenfed, Mark E. Smith, Mouse On Mars - Serious Brainskin.flac": {
+      "artist": "Von Südenfed, Mark E. Smith, Mouse On Mars",
+      "title": "Serious Brainskin",
+      "filename": "Von Südenfed, Mark E. Smith, Mouse On Mars - Serious Brainskin.flac",
+      "path": "/home/andreas/Music/Library/flac/Von Südenfed, Mark E. Smith, Mouse On Mars - Serious Brainskin.flac",
+      "bpm": 112.3,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -9.0,
+      "true_peak_dbtp": 0.8,
+      "duration_sec": 231.9,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T14:35:43.251187"
+    },
+    "Von Südenfed, Mark E. Smith, Mouse On Mars - Speech Contamination _ German Fear of Österreich.flac": {
+      "artist": "Von Südenfed, Mark E. Smith, Mouse On Mars",
+      "title": "Speech Contamination _ German Fear of Österreich",
+      "filename": "Von Südenfed, Mark E. Smith, Mouse On Mars - Speech Contamination _ German Fear of Österreich.flac",
+      "path": "/home/andreas/Music/Library/flac/Von Südenfed, Mark E. Smith, Mouse On Mars - Speech Contamination _ German Fear of Österreich.flac",
+      "bpm": 126.0,
+      "key": "Ab major",
+      "camelot": "4B",
+      "energy": "high",
+      "lufs": -9.8,
+      "true_peak_dbtp": 0.5,
+      "duration_sec": 239.9,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T14:39:57.323299"
+    },
+    "Von Südenfed, Mark E. Smith, Mouse On Mars - The Young The Faceless And The Codes.flac": {
+      "artist": "Von Südenfed, Mark E. Smith, Mouse On Mars",
+      "title": "The Young The Faceless And The Codes",
+      "filename": "Von Südenfed, Mark E. Smith, Mouse On Mars - The Young The Faceless And The Codes.flac",
+      "path": "/home/andreas/Music/Library/flac/Von Südenfed, Mark E. Smith, Mouse On Mars - The Young The Faceless And The Codes.flac",
+      "bpm": 114.8,
+      "key": "D major",
+      "camelot": "10B",
+      "energy": "high",
+      "lufs": -9.8,
+      "true_peak_dbtp": 0.5,
+      "duration_sec": 272.1,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T14:44:44.948273"
+    },
+    "Von Südenfed, Mark E. Smith, Mouse On Mars - Duckrog.flac": {
+      "artist": "Von Südenfed, Mark E. Smith, Mouse On Mars",
+      "title": "Duckrog",
+      "filename": "Von Südenfed, Mark E. Smith, Mouse On Mars - Duckrog.flac",
+      "path": "/home/andreas/Music/Library/flac/Von Südenfed, Mark E. Smith, Mouse On Mars - Duckrog.flac",
+      "bpm": 92.3,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -9.6,
+      "true_peak_dbtp": 0.8,
+      "duration_sec": 167.3,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T14:47:44.728760"
+    },
+    "Von Südenfed, Mark E. Smith, Mouse On Mars - Chicken Yiamas.flac": {
+      "artist": "Von Südenfed, Mark E. Smith, Mouse On Mars",
+      "title": "Chicken Yiamas",
+      "filename": "Von Südenfed, Mark E. Smith, Mouse On Mars - Chicken Yiamas.flac",
+      "path": "/home/andreas/Music/Library/flac/Von Südenfed, Mark E. Smith, Mouse On Mars - Chicken Yiamas.flac",
+      "bpm": 99.4,
+      "key": "F minor",
+      "camelot": "4A",
+      "energy": "mid",
+      "lufs": -12.1,
+      "true_peak_dbtp": 0.9,
+      "duration_sec": 156.4,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T14:50:33.548006"
+    },
+    "Von Südenfed, Mark E. Smith, Mouse On Mars - That Sound Wiped.flac": {
+      "artist": "Von Südenfed, Mark E. Smith, Mouse On Mars",
+      "title": "That Sound Wiped",
+      "filename": "Von Südenfed, Mark E. Smith, Mouse On Mars - That Sound Wiped.flac",
+      "path": "/home/andreas/Music/Library/flac/Von Südenfed, Mark E. Smith, Mouse On Mars - That Sound Wiped.flac",
+      "bpm": 105.5,
+      "key": "Db major",
+      "camelot": "3B",
+      "energy": "high",
+      "lufs": -11.5,
+      "true_peak_dbtp": 0.5,
+      "duration_sec": 365.2,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T14:56:57.315156"
+    },
+    "Von Südenfed, Mark E. Smith, Mouse On Mars - Jbak Lois Lane.flac": {
+      "artist": "Von Südenfed, Mark E. Smith, Mouse On Mars",
+      "title": "Jbak Lois Lane",
+      "filename": "Von Südenfed, Mark E. Smith, Mouse On Mars - Jbak Lois Lane.flac",
+      "path": "/home/andreas/Music/Library/flac/Von Südenfed, Mark E. Smith, Mouse On Mars - Jbak Lois Lane.flac",
+      "bpm": 152.0,
+      "key": "C minor",
+      "camelot": "5A",
+      "energy": "low",
+      "lufs": -19.4,
+      "true_peak_dbtp": -0.0,
+      "duration_sec": 176.5,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:00:16.428907"
+    },
+    "Von Südenfed, Mark E. Smith, Mouse On Mars - Dearest Friends.flac": {
+      "artist": "Von Südenfed, Mark E. Smith, Mouse On Mars",
+      "title": "Dearest Friends",
+      "filename": "Von Südenfed, Mark E. Smith, Mouse On Mars - Dearest Friends.flac",
+      "path": "/home/andreas/Music/Library/flac/Von Südenfed, Mark E. Smith, Mouse On Mars - Dearest Friends.flac",
+      "bpm": 99.4,
+      "key": "E major",
+      "camelot": "12B",
+      "energy": "high",
+      "lufs": -12.8,
+      "true_peak_dbtp": 0.0,
+      "duration_sec": 284.2,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:05:17.309059"
+    },
+    "The Fall - The Birmingham School Of Business School.flac": {
+      "artist": "The Fall",
+      "title": "The Birmingham School Of Business School",
+      "filename": "The Fall - The Birmingham School Of Business School.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - The Birmingham School Of Business School.flac",
+      "bpm": 123.0,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "mid",
+      "lufs": -13.7,
+      "true_peak_dbtp": -0.7,
+      "duration_sec": 404.0,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:12:24.430993"
+    },
+    "The Fall - Free Range.flac": {
+      "artist": "The Fall",
+      "title": "Free Range",
+      "filename": "The Fall - Free Range.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Free Range.flac",
+      "bpm": 120.2,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "mid",
+      "lufs": -14.5,
+      "true_peak_dbtp": -0.7,
+      "duration_sec": 237.4,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:16:36.214382"
+    },
+    "The Fall - Return (SINCD8 Single).flac": {
+      "artist": "The Fall",
+      "title": "Return (SINCD8 Single)",
+      "filename": "The Fall - Return (SINCD8 Single).flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Return (SINCD8 Single).flac",
+      "bpm": 95.7,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -15.1,
+      "true_peak_dbtp": -0.8,
+      "duration_sec": 243.0,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:20:53.579566"
+    },
+    "The Fall - Time Enough At Last.flac": {
+      "artist": "The Fall",
+      "title": "Time Enough At Last",
+      "filename": "The Fall - Time Enough At Last.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Time Enough At Last.flac",
+      "bpm": 126.0,
+      "key": "B minor",
+      "camelot": "10A",
+      "energy": "mid",
+      "lufs": -13.5,
+      "true_peak_dbtp": -0.6,
+      "duration_sec": 227.7,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:25:12.465636"
+    },
+    "The Fall - Everything Hurtz (SINCD8 Single).flac": {
+      "artist": "The Fall",
+      "title": "Everything Hurtz (SINCD8 Single)",
+      "filename": "The Fall - Everything Hurtz (SINCD8 Single).flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Everything Hurtz (SINCD8 Single).flac",
+      "bpm": 161.5,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -14.9,
+      "true_peak_dbtp": -0.8,
+      "duration_sec": 245.9,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:29:44.593057"
+    },
+    "The Fall - Immortality.flac": {
+      "artist": "The Fall",
+      "title": "Immortality",
+      "filename": "The Fall - Immortality.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Immortality.flac",
+      "bpm": 110.0,
+      "key": "G major",
+      "camelot": "9B",
+      "energy": "mid",
+      "lufs": -15.6,
+      "true_peak_dbtp": -0.8,
+      "duration_sec": 269.6,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:34:48.041319"
+    },
+    "The Fall - Two-Face!.flac": {
+      "artist": "The Fall",
+      "title": "Two-Face!",
+      "filename": "The Fall - Two-Face!.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Two-Face!.flac",
+      "bpm": 123.0,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -12.4,
+      "true_peak_dbtp": -1.0,
+      "duration_sec": 361.3,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:41:26.706107"
+    },
+    "The Fall - Just Waiting.flac": {
+      "artist": "The Fall",
+      "title": "Just Waiting",
+      "filename": "The Fall - Just Waiting.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Just Waiting.flac",
+      "bpm": 126.0,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -14.0,
+      "true_peak_dbtp": -0.9,
+      "duration_sec": 277.5,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:46:34.652142"
+    },
+    "The Fall - So-Called Dangerous.flac": {
+      "artist": "The Fall",
+      "title": "So-Called Dangerous",
+      "filename": "The Fall - So-Called Dangerous.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - So-Called Dangerous.flac",
+      "bpm": 117.5,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "mid",
+      "lufs": -15.9,
+      "true_peak_dbtp": -1.1,
+      "duration_sec": 224.0,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:50:47.963510"
+    },
+    "The Fall - Gentlemen's Agreement.flac": {
+      "artist": "The Fall",
+      "title": "Gentlemen's Agreement",
+      "filename": "The Fall - Gentlemen's Agreement.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Gentlemen's Agreement.flac",
+      "bpm": 105.5,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -17.0,
+      "true_peak_dbtp": -0.6,
+      "duration_sec": 273.0,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:55:53.941991"
+    },
+    "The Fall - Married, 2 Kids.flac": {
+      "artist": "The Fall",
+      "title": "Married, 2 Kids",
+      "filename": "The Fall - Married, 2 Kids.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Married, 2 Kids.flac",
+      "bpm": 120.2,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "mid",
+      "lufs": -14.7,
+      "true_peak_dbtp": -0.7,
+      "duration_sec": 164.0,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T15:59:02.912848"
+    },
+    "The Fall - Crew Filth.flac": {
+      "artist": "The Fall",
+      "title": "Crew Filth",
+      "filename": "The Fall - Crew Filth.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Crew Filth.flac",
+      "bpm": 126.0,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "low",
+      "lufs": -19.8,
+      "true_peak_dbtp": -0.9,
+      "duration_sec": 324.1,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T16:05:03.786889"
+    },
+    "The Fall - Ladybird (Green Grass).flac": {
+      "artist": "The Fall",
+      "title": "Ladybird (Green Grass)",
+      "filename": "The Fall - Ladybird (Green Grass).flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Ladybird (Green Grass).flac",
+      "bpm": 156.6,
+      "key": "D major",
+      "camelot": "10B",
+      "energy": "high",
+      "lufs": -8.8,
+      "true_peak_dbtp": 0.6,
+      "duration_sec": 242.3,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T16:09:38.225516"
+    },
+    "The Fall - Lost in Music.flac": {
+      "artist": "The Fall",
+      "title": "Lost in Music",
+      "filename": "The Fall - Lost in Music.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Lost in Music.flac",
+      "bpm": 126.0,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "high",
+      "lufs": -9.3,
+      "true_peak_dbtp": 1.0,
+      "duration_sec": 230.0,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T16:14:03.334653"
+    },
+    "The Fall - Glam-Racket.flac": {
+      "artist": "The Fall",
+      "title": "Glam-Racket",
+      "filename": "The Fall - Glam-Racket.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Glam-Racket.flac",
+      "bpm": 132.5,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "high",
+      "lufs": -9.9,
+      "true_peak_dbtp": 1.7,
+      "duration_sec": 194.3,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T16:17:48.057358"
+    },
+    "The Fall - I'm Going to Spain.flac": {
+      "artist": "The Fall",
+      "title": "I'm Going to Spain",
+      "filename": "The Fall - I'm Going to Spain.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - I'm Going to Spain.flac",
+      "bpm": 126.0,
+      "key": "Ab major",
+      "camelot": "4B",
+      "energy": "high",
+      "lufs": -9.5,
+      "true_peak_dbtp": 0.9,
+      "duration_sec": 208.0,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T16:21:48.013685"
+    },
+    "The Fall - It's a Curse.flac": {
+      "artist": "The Fall",
+      "title": "It's a Curse",
+      "filename": "The Fall - It's a Curse.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - It's a Curse.flac",
+      "bpm": 143.6,
+      "key": "E major",
+      "camelot": "12B",
+      "energy": "high",
+      "lufs": -8.7,
+      "true_peak_dbtp": 0.4,
+      "duration_sec": 321.9,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T16:27:59.847036"
+    },
+    "The Fall - Paranoia Man in Cheap Shit Room.flac": {
+      "artist": "The Fall",
+      "title": "Paranoia Man in Cheap Shit Room",
+      "filename": "The Fall - Paranoia Man in Cheap Shit Room.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Paranoia Man in Cheap Shit Room.flac",
+      "bpm": 129.2,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -8.4,
+      "true_peak_dbtp": 0.5,
+      "duration_sec": 269.7,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T16:33:06.962364"
+    },
+    "The Fall - Service.flac": {
+      "artist": "The Fall",
+      "title": "Service",
+      "filename": "The Fall - Service.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Service.flac",
+      "bpm": 120.2,
+      "key": "F major",
+      "camelot": "7B",
+      "energy": "high",
+      "lufs": -8.6,
+      "true_peak_dbtp": 0.7,
+      "duration_sec": 251.7,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T16:37:48.414103"
+    },
+    "The Fall - The League of Bald-Headed Men.flac": {
+      "artist": "The Fall",
+      "title": "The League of Bald-Headed Men",
+      "filename": "The Fall - The League of Bald-Headed Men.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - The League of Bald-Headed Men.flac",
+      "bpm": 129.2,
+      "key": "A major",
+      "camelot": "11B",
+      "energy": "high",
+      "lufs": -7.5,
+      "true_peak_dbtp": 0.5,
+      "duration_sec": 249.7,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T16:42:30.089582"
+    },
+    "The Fall - Past Gone Mad.flac": {
+      "artist": "The Fall",
+      "title": "Past Gone Mad",
+      "filename": "The Fall - Past Gone Mad.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Past Gone Mad.flac",
+      "bpm": 136.0,
+      "key": "G major",
+      "camelot": "9B",
+      "energy": "high",
+      "lufs": -8.5,
+      "true_peak_dbtp": 0.6,
+      "duration_sec": 262.1,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T16:47:22.817078"
+    },
+    "The Fall - Light _ Fireworks.flac": {
+      "artist": "The Fall",
+      "title": "Light _ Fireworks",
+      "filename": "The Fall - Light _ Fireworks.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Light _ Fireworks.flac",
+      "bpm": 147.7,
+      "key": "A major",
+      "camelot": "11B",
+      "energy": "mid",
+      "lufs": -13.0,
+      "true_peak_dbtp": 0.3,
+      "duration_sec": 229.5,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T16:51:38.186723"
+    },
+    "The Fall - Why Are People Grudgeful?.flac": {
+      "artist": "The Fall",
+      "title": "Why Are People Grudgeful?",
+      "filename": "The Fall - Why Are People Grudgeful?.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Why Are People Grudgeful?.flac",
+      "bpm": 72.8,
+      "key": "C major",
+      "camelot": "8B",
+      "energy": "high",
+      "lufs": -8.3,
+      "true_peak_dbtp": 0.9,
+      "duration_sec": 271.2,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T16:56:38.153323"
+    },
+    "The Fall - League Moon Monkey Mix.flac": {
+      "artist": "The Fall",
+      "title": "League Moon Monkey Mix",
+      "filename": "The Fall - League Moon Monkey Mix.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - League Moon Monkey Mix.flac",
+      "bpm": 129.2,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "high",
+      "lufs": -9.9,
+      "true_peak_dbtp": 1.8,
+      "duration_sec": 276.9,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:01:54.541793"
+    },
+    "The Fall - Sing! Harpy.flac": {
+      "artist": "The Fall",
+      "title": "Sing! Harpy",
+      "filename": "The Fall - Sing! Harpy.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Sing! Harpy.flac",
+      "bpm": 178.2,
+      "key": "A major",
+      "camelot": "11B",
+      "energy": "mid",
+      "lufs": -13.5,
+      "true_peak_dbtp": -0.0,
+      "duration_sec": 324.1,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:07:46.007248"
+    },
+    "The Fall - I'm Frank.flac": {
+      "artist": "The Fall",
+      "title": "I'm Frank",
+      "filename": "The Fall - I'm Frank.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - I'm Frank.flac",
+      "bpm": 147.7,
+      "key": "B major",
+      "camelot": "1B",
+      "energy": "mid",
+      "lufs": -14.2,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 202.4,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:11:21.481222"
+    },
+    "The Fall - Bill Is Dead.flac": {
+      "artist": "The Fall",
+      "title": "Bill Is Dead",
+      "filename": "The Fall - Bill Is Dead.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Bill Is Dead.flac",
+      "bpm": 156.6,
+      "key": "D major",
+      "camelot": "10B",
+      "energy": "mid",
+      "lufs": -14.3,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 272.8,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:16:09.288241"
+    },
+    "The Fall - Black Monk Theme (Part 1).flac": {
+      "artist": "The Fall",
+      "title": "Black Monk Theme (Part 1)",
+      "filename": "The Fall - Black Monk Theme (Part 1).flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Black Monk Theme (Part 1).flac",
+      "bpm": 84.7,
+      "key": "Bb minor",
+      "camelot": "3A",
+      "energy": "mid",
+      "lufs": -12.3,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 275.0,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:20:59.505730"
+    },
+    "The Fall - Popcorn Double Feature.flac": {
+      "artist": "The Fall",
+      "title": "Popcorn Double Feature",
+      "filename": "The Fall - Popcorn Double Feature.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Popcorn Double Feature.flac",
+      "bpm": 132.5,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -13.5,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 224.4,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:24:57.954946"
+    },
+    "The Fall - Telephone Thing.flac": {
+      "artist": "The Fall",
+      "title": "Telephone Thing",
+      "filename": "The Fall - Telephone Thing.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Telephone Thing.flac",
+      "bpm": 110.0,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "mid",
+      "lufs": -15.0,
+      "true_peak_dbtp": 0.0,
+      "duration_sec": 251.0,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:29:25.151279"
+    },
+    "The Fall - Hilary.flac": {
+      "artist": "The Fall",
+      "title": "Hilary",
+      "filename": "The Fall - Hilary.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Hilary.flac",
+      "bpm": 143.6,
+      "key": "C major",
+      "camelot": "8B",
+      "energy": "mid",
+      "lufs": -14.1,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 149.6,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:32:07.117555"
+    },
+    "The Fall - Chicago Now.flac": {
+      "artist": "The Fall",
+      "title": "Chicago Now",
+      "filename": "The Fall - Chicago Now.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Chicago Now.flac",
+      "bpm": 110.0,
+      "key": "G major",
+      "camelot": "9B",
+      "energy": "mid",
+      "lufs": -15.1,
+      "true_peak_dbtp": -0.3,
+      "duration_sec": 359.7,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:38:23.557080"
+    },
+    "The Fall - The Littlest Rebel.flac": {
+      "artist": "The Fall",
+      "title": "The Littlest Rebel",
+      "filename": "The Fall - The Littlest Rebel.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - The Littlest Rebel.flac",
+      "bpm": 136.0,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -14.3,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 217.0,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:42:14.563812"
+    },
+    "The Fall - And Therein ....flac": {
+      "artist": "The Fall",
+      "title": "And Therein ...",
+      "filename": "The Fall - And Therein ....flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - And Therein ....flac",
+      "bpm": 184.6,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "mid",
+      "lufs": -14.4,
+      "true_peak_dbtp": 0.5,
+      "duration_sec": 173.3,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:45:20.589936"
+    },
+    "The Fall - Ten Houses of Eve.flac": {
+      "artist": "The Fall",
+      "title": "Ten Houses of Eve",
+      "filename": "The Fall - Ten Houses of Eve.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Ten Houses of Eve.flac",
+      "bpm": 147.7,
+      "key": "Eb major",
+      "camelot": "5B",
+      "energy": "low",
+      "lufs": -19.4,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 219.5,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:49:14.476827"
+    },
+    "The Fall - Masquerade.flac": {
+      "artist": "The Fall",
+      "title": "Masquerade",
+      "filename": "The Fall - Masquerade.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Masquerade.flac",
+      "bpm": 117.5,
+      "key": "C# minor",
+      "camelot": "12A",
+      "energy": "mid",
+      "lufs": -15.6,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 238.2,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:53:29.967366"
+    },
+    "The Fall - Hurricane Edward.flac": {
+      "artist": "The Fall",
+      "title": "Hurricane Edward",
+      "filename": "The Fall - Hurricane Edward.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Hurricane Edward.flac",
+      "bpm": 123.0,
+      "key": "E major",
+      "camelot": "12B",
+      "energy": "mid",
+      "lufs": -18.0,
+      "true_peak_dbtp": -0.0,
+      "duration_sec": 352.1,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T17:59:43.422692"
+    },
+    "The Fall - I'm a Mummy.flac": {
+      "artist": "The Fall",
+      "title": "I'm a Mummy",
+      "filename": "The Fall - I'm a Mummy.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - I'm a Mummy.flac",
+      "bpm": 161.5,
+      "key": "E major",
+      "camelot": "12B",
+      "energy": "mid",
+      "lufs": -13.8,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 157.0,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:02:39.369468"
+    },
+    "The Fall - The Quartet of Doc Shanley.flac": {
+      "artist": "The Fall",
+      "title": "The Quartet of Doc Shanley",
+      "filename": "The Fall - The Quartet of Doc Shanley.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - The Quartet of Doc Shanley.flac",
+      "bpm": 126.0,
+      "key": "F# minor",
+      "camelot": "11A",
+      "energy": "mid",
+      "lufs": -14.6,
+      "true_peak_dbtp": -0.4,
+      "duration_sec": 193.7,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:06:10.111292"
+    },
+    "The Fall - Jap Kid.flac": {
+      "artist": "The Fall",
+      "title": "Jap Kid",
+      "filename": "The Fall - Jap Kid.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Jap Kid.flac",
+      "bpm": 55.0,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "low",
+      "lufs": -21.5,
+      "true_peak_dbtp": -1.3,
+      "duration_sec": 183.4,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:09:26.451866"
+    },
+    "The Fall - 4 1_2 Inch.flac": {
+      "artist": "The Fall",
+      "title": "4 1_2 Inch",
+      "filename": "The Fall - 4 1_2 Inch.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - 4 1_2 Inch.flac",
+      "bpm": 117.5,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "mid",
+      "lufs": -13.5,
+      "true_peak_dbtp": -1.0,
+      "duration_sec": 236.2,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:13:37.087065"
+    },
+    "The Fall - Jungle Rock.flac": {
+      "artist": "The Fall",
+      "title": "Jungle Rock",
+      "filename": "The Fall - Jungle Rock.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Jungle Rock.flac",
+      "bpm": 64.6,
+      "key": "A major",
+      "camelot": "11B",
+      "energy": "mid",
+      "lufs": -17.9,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 190.8,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:17:01.372987"
+    },
+    "The Fall - Ol' Gang.flac": {
+      "artist": "The Fall",
+      "title": "Ol' Gang",
+      "filename": "The Fall - Ol' Gang.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Ol' Gang.flac",
+      "bpm": 156.6,
+      "key": "G major",
+      "camelot": "9B",
+      "energy": "mid",
+      "lufs": -14.3,
+      "true_peak_dbtp": -1.4,
+      "duration_sec": 239.9,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:21:16.126753"
+    },
+    "The Fall - Tragic Days.flac": {
+      "artist": "The Fall",
+      "title": "Tragic Days",
+      "filename": "The Fall - Tragic Days.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Tragic Days.flac",
+      "bpm": 129.2,
+      "key": "C# minor",
+      "camelot": "12A",
+      "energy": "low",
+      "lufs": -24.5,
+      "true_peak_dbtp": -3.8,
+      "duration_sec": 88.9,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:22:55.735519"
+    },
+    "The Fall - I Come and Stand and Your Door.flac": {
+      "artist": "The Fall",
+      "title": "I Come and Stand and Your Door",
+      "filename": "The Fall - I Come and Stand and Your Door.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - I Come and Stand and Your Door.flac",
+      "bpm": 55.0,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "low",
+      "lufs": -20.4,
+      "true_peak_dbtp": -0.3,
+      "duration_sec": 211.4,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:26:41.343116"
+    },
+    "The Fall - Levitate.flac": {
+      "artist": "The Fall",
+      "title": "Levitate",
+      "filename": "The Fall - Levitate.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Levitate.flac",
+      "bpm": 112.3,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "low",
+      "lufs": -17.0,
+      "true_peak_dbtp": 0.0,
+      "duration_sec": 169.5,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:30:52.148127"
+    },
+    "The Fall - Everybody but Myself.flac": {
+      "artist": "The Fall",
+      "title": "Everybody but Myself",
+      "filename": "The Fall - Everybody but Myself.flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Everybody but Myself.flac",
+      "bpm": 112.3,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "mid",
+      "lufs": -15.9,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 252.8,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:35:20.050491"
+    },
+    "The Fall - Masquerade (Single Mix).flac": {
+      "artist": "The Fall",
+      "title": "Masquerade (Single Mix)",
+      "filename": "The Fall - Masquerade (Single Mix).flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Masquerade (Single Mix).flac",
+      "bpm": 112.3,
+      "key": "C major",
+      "camelot": "8B",
+      "energy": "mid",
+      "lufs": -17.6,
+      "true_peak_dbtp": -1.4,
+      "duration_sec": 233.2,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:39:30.592350"
+    },
+    "The Fall - Ten Houses of Eve (Remix).flac": {
+      "artist": "The Fall",
+      "title": "Ten Houses of Eve (Remix)",
+      "filename": "The Fall - Ten Houses of Eve (Remix).flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall - Ten Houses of Eve (Remix).flac",
+      "bpm": 143.6,
+      "key": "F minor",
+      "camelot": "4A",
+      "energy": "mid",
+      "lufs": -18.9,
+      "true_peak_dbtp": -2.3,
+      "duration_sec": 224.0,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:43:29.006160"
+    },
+    "The Fall, Mr Natural - Masquerade (Mr Natural Mix).flac": {
+      "artist": "The Fall, Mr Natural",
+      "title": "Masquerade (Mr Natural Mix)",
+      "filename": "The Fall, Mr Natural - Masquerade (Mr Natural Mix).flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall, Mr Natural - Masquerade (Mr Natural Mix).flac",
+      "bpm": 129.2,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -18.5,
+      "true_peak_dbtp": -2.7,
+      "duration_sec": 427.7,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:50:58.602950"
+    },
+    "The Fall, PWL - Masquerade (PWL Mix).flac": {
+      "artist": "The Fall, PWL",
+      "title": "Masquerade (PWL Mix)",
+      "filename": "The Fall, PWL - Masquerade (PWL Mix).flac",
+      "path": "/home/andreas/Music/Library/flac/The Fall, PWL - Masquerade (PWL Mix).flac",
+      "bpm": 112.3,
+      "key": "C major",
+      "camelot": "8B",
+      "energy": "mid",
+      "lufs": -17.9,
+      "true_peak_dbtp": -4.5,
+      "duration_sec": 240.7,
+      "playlists": [
+        "The Fall for the dance floor"
+      ],
+      "added": "2026-12-22T18:55:13.817392"
+    },
+    "Dub Squad - Blown Fruit.flac": {
+      "artist": "Dub Squad",
+      "title": "Blown Fruit",
+      "filename": "Dub Squad - Blown Fruit.flac",
+      "path": "/home/andreas/Music/Library/flac/Dub Squad - Blown Fruit.flac",
+      "bpm": 103.4,
+      "key": "F major",
+      "camelot": "7B",
+      "energy": "mid",
+      "lufs": -14.1,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 557.3,
+      "playlists": [
+        "Optimal Munich Dig, Dec 2026"
+      ],
+      "added": "2026-12-23T09:06:28.110058"
+    },
+    "Akio _ Okihide - Phoenix At Desert.flac": {
+      "artist": "Akio _ Okihide",
+      "title": "Phoenix At Desert",
+      "filename": "Akio _ Okihide - Phoenix At Desert.flac",
+      "path": "/home/andreas/Music/Library/flac/Akio _ Okihide - Phoenix At Desert.flac",
+      "bpm": 71.8,
+      "key": "E major",
+      "camelot": "12B",
+      "energy": "mid",
+      "lufs": -15.1,
+      "true_peak_dbtp": -1.0,
+      "duration_sec": 351.4,
+      "playlists": [
+        "Optimal Munich Dig, Dec 2026"
+      ],
+      "added": "2026-12-23T09:12:37.625694"
+    },
+    "Palomatic - Flutter.flac": {
+      "artist": "Palomatic",
+      "title": "Flutter",
+      "filename": "Palomatic - Flutter.flac",
+      "path": "/home/andreas/Music/Library/flac/Palomatic - Flutter.flac",
+      "bpm": 103.4,
+      "key": "D major",
+      "camelot": "10B",
+      "energy": "mid",
+      "lufs": -16.2,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 393.1,
+      "playlists": [
+        "Optimal Munich Dig, Dec 2026"
+      ],
+      "added": "2026-12-23T09:19:37.154875"
+    },
+    "Virgo - Prelude.flac": {
+      "artist": "Virgo",
+      "title": "Prelude",
+      "filename": "Virgo - Prelude.flac",
+      "path": "/home/andreas/Music/Library/flac/Virgo - Prelude.flac",
+      "bpm": 101.3,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "mid",
+      "lufs": -15.3,
+      "true_peak_dbtp": -0.7,
+      "duration_sec": 243.1,
+      "playlists": [
+        "Optimal Munich Dig, Dec 2026"
+      ],
+      "added": "2026-12-23T09:23:54.132619"
+    },
+    "Ambient 7 - Escape.flac": {
+      "artist": "Ambient 7",
+      "title": "Escape",
+      "filename": "Ambient 7 - Escape.flac",
+      "path": "/home/andreas/Music/Library/flac/Ambient 7 - Escape.flac",
+      "bpm": 107.7,
+      "key": "G major",
+      "camelot": "9B",
+      "energy": "mid",
+      "lufs": -15.6,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 491.8,
+      "playlists": [
+        "Optimal Munich Dig, Dec 2026"
+      ],
+      "added": "2026-12-23T09:32:48.409030"
     }
   },
-  "updated": "2026-12-15T11:44:39.108769"
+  "updated": "2026-12-23T09:32:48.409137"
 }
