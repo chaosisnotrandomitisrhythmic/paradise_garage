@@ -12332,7 +12332,126 @@
         "Optimal Munich Dig, Dec 2026"
       ],
       "added": "2026-12-23T09:32:48.409030"
+    },
+    "Web - The Cycle Of Seasons.flac": {
+      "artist": "Web",
+      "title": "The Cycle Of Seasons",
+      "filename": "Web - The Cycle Of Seasons.flac",
+      "path": "/home/andreas/Music/Library/flac/Web - The Cycle Of Seasons.flac",
+      "bpm": 112.3,
+      "key": "C# minor",
+      "camelot": "12A",
+      "energy": "mid",
+      "lufs": -15.9,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 354.9,
+      "playlists": [
+        "Optimal Munich Dig, Dec 2026"
+      ],
+      "added": "2026-12-24T13:38:21.277570"
+    },
+    "Yukihiro Fukutomi - 5 Blind Boys.flac": {
+      "artist": "Yukihiro Fukutomi",
+      "title": "5 Blind Boys",
+      "filename": "Yukihiro Fukutomi - 5 Blind Boys.flac",
+      "path": "/home/andreas/Music/Library/flac/Yukihiro Fukutomi - 5 Blind Boys.flac",
+      "bpm": 147.7,
+      "key": "Db major",
+      "camelot": "3B",
+      "energy": "mid",
+      "lufs": -17.0,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 581.4,
+      "playlists": [
+        "Optimal Munich Dig, Dec 2026"
+      ],
+      "added": "2026-12-24T13:48:18.686531"
+    },
+    "Katsuya Hironaka - Pause.flac": {
+      "artist": "Katsuya Hironaka",
+      "title": "Pause",
+      "filename": "Katsuya Hironaka - Pause.flac",
+      "path": "/home/andreas/Music/Library/flac/Katsuya Hironaka - Pause.flac",
+      "bpm": 129.2,
+      "key": "E major",
+      "camelot": "12B",
+      "energy": "mid",
+      "lufs": -17.7,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 412.3,
+      "playlists": [
+        "Optimal Munich Dig, Dec 2026"
+      ],
+      "added": "2026-12-24T13:55:24.621799"
+    },
+    "Riow Arai - 1969.flac": {
+      "artist": "Riow Arai",
+      "title": "1969",
+      "filename": "Riow Arai - 1969.flac",
+      "path": "/home/andreas/Music/Library/flac/Riow Arai - 1969.flac",
+      "bpm": 99.4,
+      "key": "Db major",
+      "camelot": "3B",
+      "energy": "mid",
+      "lufs": -16.3,
+      "true_peak_dbtp": -2.8,
+      "duration_sec": 404.9,
+      "playlists": [
+        "Optimal Munich Dig, Dec 2026"
+      ],
+      "added": "2026-12-24T14:02:22.785888"
+    },
+    "Modern Living - Snow Bird.flac": {
+      "artist": "Modern Living",
+      "title": "Snow Bird",
+      "filename": "Modern Living - Snow Bird.flac",
+      "path": "/home/andreas/Music/Library/flac/Modern Living - Snow Bird.flac",
+      "bpm": 99.4,
+      "key": "Bb major",
+      "camelot": "6B",
+      "energy": "mid",
+      "lufs": -16.0,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 442.6,
+      "playlists": [
+        "Optimal Munich Dig, Dec 2026"
+      ],
+      "added": "2026-12-24T14:09:59.244349"
+    },
+    "Missing Project - Poisson D'Avril (Galaxy Dub).flac": {
+      "artist": "Missing Project",
+      "title": "Poisson D'Avril (Galaxy Dub)",
+      "filename": "Missing Project - Poisson D'Avril (Galaxy Dub).flac",
+      "path": "/home/andreas/Music/Library/flac/Missing Project - Poisson D'Avril (Galaxy Dub).flac",
+      "bpm": 152.0,
+      "key": "Ab major",
+      "camelot": "4B",
+      "energy": "mid",
+      "lufs": -16.1,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 463.5,
+      "playlists": [
+        "Optimal Munich Dig, Dec 2026"
+      ],
+      "added": "2026-12-24T14:17:56.547199"
+    },
+    "Drawing Future Life - 1969.flac": {
+      "artist": "Drawing Future Life",
+      "title": "1969",
+      "filename": "Drawing Future Life - 1969.flac",
+      "path": "/home/andreas/Music/Library/flac/Drawing Future Life - 1969.flac",
+      "bpm": 161.5,
+      "key": "C major",
+      "camelot": "8B",
+      "energy": "mid",
+      "lufs": -17.0,
+      "true_peak_dbtp": -3.9,
+      "duration_sec": 410.5,
+      "playlists": [
+        "Optimal Munich Dig, Dec 2026"
+      ],
+      "added": "2026-12-24T14:25:00.187036"
     }
   },
-  "updated": "2026-12-23T09:32:48.409137"
+  "updated": "2026-12-24T14:25:00.187062"
 }
