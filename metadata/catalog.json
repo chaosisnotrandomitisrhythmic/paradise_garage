@@ -12451,7 +12451,517 @@
         "Optimal Munich Dig, Dec 2026"
       ],
       "added": "2026-12-24T14:25:00.187036"
+    },
+    "Sigward, Oliver Sudden - Sunburst.flac": {
+      "artist": "Sigward, Oliver Sudden",
+      "title": "Sunburst",
+      "filename": "Sigward, Oliver Sudden - Sunburst.flac",
+      "path": "/home/andreas/Music/Library/flac/Sigward, Oliver Sudden - Sunburst.flac",
+      "bpm": 114.8,
+      "key": "D major",
+      "camelot": "10B",
+      "energy": "high",
+      "lufs": -11.7,
+      "true_peak_dbtp": 0.6,
+      "duration_sec": 487.0,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T13:12:29.341783"
+    },
+    "Radioactive Man - Goodnight Morton.flac": {
+      "artist": "Radioactive Man",
+      "title": "Goodnight Morton",
+      "filename": "Radioactive Man - Goodnight Morton.flac",
+      "path": "/home/andreas/Music/Library/flac/Radioactive Man - Goodnight Morton.flac",
+      "bpm": 156.6,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -16.7,
+      "true_peak_dbtp": 0.0,
+      "duration_sec": 230.8,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T13:16:32.156546"
+    },
+    "Flamaradas - Pasaje entre las cañas.flac": {
+      "artist": "Flamaradas",
+      "title": "Pasaje entre las cañas",
+      "filename": "Flamaradas - Pasaje entre las cañas.flac",
+      "path": "/home/andreas/Music/Library/flac/Flamaradas - Pasaje entre las cañas.flac",
+      "bpm": 103.4,
+      "key": "F# major",
+      "camelot": "2B",
+      "energy": "high",
+      "lufs": -8.6,
+      "true_peak_dbtp": 0.3,
+      "duration_sec": 191.4,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T13:19:54.839584"
+    },
+    "upsammy, Valentina Magaletti - Thickness of Signs.flac": {
+      "artist": "upsammy, Valentina Magaletti",
+      "title": "Thickness of Signs",
+      "filename": "upsammy, Valentina Magaletti - Thickness of Signs.flac",
+      "path": "/home/andreas/Music/Library/flac/upsammy, Valentina Magaletti - Thickness of Signs.flac",
+      "bpm": 129.2,
+      "key": "B major",
+      "camelot": "1B",
+      "energy": "high",
+      "lufs": -10.5,
+      "true_peak_dbtp": -0.0,
+      "duration_sec": 311.9,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T13:25:19.396967"
+    },
+    "DJ Spanish Fly - Cement Shoes.flac": {
+      "artist": "DJ Spanish Fly",
+      "title": "Cement Shoes",
+      "filename": "DJ Spanish Fly - Cement Shoes.flac",
+      "path": "/home/andreas/Music/Library/flac/DJ Spanish Fly - Cement Shoes.flac",
+      "bpm": 67.1,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -8.1,
+      "true_peak_dbtp": 0.0,
+      "duration_sec": 277.2,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T13:30:08.171644"
+    },
+    "Mulatu Astatke - Tezeta (Nostalgia).flac": {
+      "artist": "Mulatu Astatke",
+      "title": "Tezeta (Nostalgia)",
+      "filename": "Mulatu Astatke - Tezeta (Nostalgia).flac",
+      "path": "/home/andreas/Music/Library/flac/Mulatu Astatke - Tezeta (Nostalgia).flac",
+      "bpm": 156.6,
+      "key": "Eb major",
+      "camelot": "5B",
+      "energy": "high",
+      "lufs": -10.8,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 376.6,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T13:36:38.262596"
+    },
+    "Dorothy Ashby - Little Sunflower.flac": {
+      "artist": "Dorothy Ashby",
+      "title": "Little Sunflower",
+      "filename": "Dorothy Ashby - Little Sunflower.flac",
+      "path": "/home/andreas/Music/Library/flac/Dorothy Ashby - Little Sunflower.flac",
+      "bpm": 152.0,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "mid",
+      "lufs": -14.0,
+      "true_peak_dbtp": 0.0,
+      "duration_sec": 225.3,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T13:40:35.260939"
+    },
+    "Boule Noire - Kiki d'Hollywood.flac": {
+      "artist": "Boule Noire",
+      "title": "Kiki d'Hollywood",
+      "filename": "Boule Noire - Kiki d'Hollywood.flac",
+      "path": "/home/andreas/Music/Library/flac/Boule Noire - Kiki d'Hollywood.flac",
+      "bpm": 110.0,
+      "key": "F major",
+      "camelot": "7B",
+      "energy": "mid",
+      "lufs": -13.9,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 209.6,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T13:44:15.895714"
+    },
+    "Breakwater - Release The Beast (Single Version).flac": {
+      "artist": "Breakwater",
+      "title": "Release The Beast (Single Version)",
+      "filename": "Breakwater - Release The Beast (Single Version).flac",
+      "path": "/home/andreas/Music/Library/flac/Breakwater - Release The Beast (Single Version).flac",
+      "bpm": 114.8,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "high",
+      "lufs": -10.8,
+      "true_peak_dbtp": -0.3,
+      "duration_sec": 242.0,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T13:48:29.606680"
+    },
+    "Spectral Display - It Takes A Muscle To Fall In Love (Remastered 2026).flac": {
+      "artist": "Spectral Display",
+      "title": "It Takes A Muscle To Fall In Love (Remastered 2026)",
+      "filename": "Spectral Display - It Takes A Muscle To Fall In Love (Remastered 2026).flac",
+      "path": "/home/andreas/Music/Library/flac/Spectral Display - It Takes A Muscle To Fall In Love (Remastered 2026).flac",
+      "bpm": 114.8,
+      "key": "Eb major",
+      "camelot": "5B",
+      "energy": "mid",
+      "lufs": -13.1,
+      "true_peak_dbtp": -0.5,
+      "duration_sec": 207.2,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T13:52:07.691914"
+    },
+    "Bentley Rhythm Ace - Theme from Gutbuster.flac": {
+      "artist": "Bentley Rhythm Ace",
+      "title": "Theme from Gutbuster",
+      "filename": "Bentley Rhythm Ace - Theme from Gutbuster.flac",
+      "path": "/home/andreas/Music/Library/flac/Bentley Rhythm Ace - Theme from Gutbuster.flac",
+      "bpm": 120.2,
+      "key": "F major",
+      "camelot": "7B",
+      "energy": "high",
+      "lufs": -8.6,
+      "true_peak_dbtp": 0.0,
+      "duration_sec": 334.8,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T13:57:55.393198"
+    },
+    "Giorgio Moroder - Knights in White Satin (Remastered).flac": {
+      "artist": "Giorgio Moroder",
+      "title": "Knights in White Satin (Remastered)",
+      "filename": "Giorgio Moroder - Knights in White Satin (Remastered).flac",
+      "path": "/home/andreas/Music/Library/flac/Giorgio Moroder - Knights in White Satin (Remastered).flac",
+      "bpm": 107.7,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -9.2,
+      "true_peak_dbtp": 0.5,
+      "duration_sec": 285.1,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T14:02:52.592910"
+    },
+    "Footprintz - Dangers Of The Mouth (Original Mix).flac": {
+      "artist": "Footprintz",
+      "title": "Dangers Of The Mouth (Original Mix)",
+      "filename": "Footprintz - Dangers Of The Mouth (Original Mix).flac",
+      "path": "/home/andreas/Music/Library/flac/Footprintz - Dangers Of The Mouth (Original Mix).flac",
+      "bpm": 99.4,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -13.6,
+      "true_peak_dbtp": -0.9,
+      "duration_sec": 286.5,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T14:07:51.256151"
+    },
+    "Poolside - Harvest Moon.flac": {
+      "artist": "Poolside",
+      "title": "Harvest Moon",
+      "filename": "Poolside - Harvest Moon.flac",
+      "path": "/home/andreas/Music/Library/flac/Poolside - Harvest Moon.flac",
+      "bpm": 105.5,
+      "key": "D major",
+      "camelot": "10B",
+      "energy": "high",
+      "lufs": -8.1,
+      "true_peak_dbtp": 0.8,
+      "duration_sec": 368.8,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T14:14:14.165213"
+    },
+    "Caribou - Bees.flac": {
+      "artist": "Caribou",
+      "title": "Bees",
+      "filename": "Caribou - Bees.flac",
+      "path": "/home/andreas/Music/Library/flac/Caribou - Bees.flac",
+      "bpm": 132.5,
+      "key": "E major",
+      "camelot": "12B",
+      "energy": "mid",
+      "lufs": -13.6,
+      "true_peak_dbtp": 0.4,
+      "duration_sec": 323.7,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T14:19:50.530190"
+    },
+    "KAYTRANADA - TRACK UNO.flac": {
+      "artist": "KAYTRANADA",
+      "title": "TRACK UNO",
+      "filename": "KAYTRANADA - TRACK UNO.flac",
+      "path": "/home/andreas/Music/Library/flac/KAYTRANADA - TRACK UNO.flac",
+      "bpm": 60.1,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -10.6,
+      "true_peak_dbtp": 0.9,
+      "duration_sec": 344.1,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T14:25:47.228173"
+    },
+    "Floating Points - Silurian Blue.flac": {
+      "artist": "Floating Points",
+      "title": "Silurian Blue",
+      "filename": "Floating Points - Silurian Blue.flac",
+      "path": "/home/andreas/Music/Library/flac/Floating Points - Silurian Blue.flac",
+      "bpm": 147.7,
+      "key": "F minor",
+      "camelot": "4A",
+      "energy": "mid",
+      "lufs": -10.1,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 421.0,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T14:33:01.959065"
+    },
+    "Seb Wildblood - _~^.flac": {
+      "artist": "Seb Wildblood",
+      "title": "_~^",
+      "filename": "Seb Wildblood - _~^.flac",
+      "path": "/home/andreas/Music/Library/flac/Seb Wildblood - _~^.flac",
+      "bpm": 114.8,
+      "key": "C major",
+      "camelot": "8B",
+      "energy": "high",
+      "lufs": -10.2,
+      "true_peak_dbtp": -0.0,
+      "duration_sec": 271.8,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T14:37:45.419998"
+    },
+    "Kid Francescoli, Julia Minkin - Moon (And It Went Like).flac": {
+      "artist": "Kid Francescoli, Julia Minkin",
+      "title": "Moon (And It Went Like)",
+      "filename": "Kid Francescoli, Julia Minkin - Moon (And It Went Like).flac",
+      "path": "/home/andreas/Music/Library/flac/Kid Francescoli, Julia Minkin - Moon (And It Went Like).flac",
+      "bpm": 117.5,
+      "key": "B minor",
+      "camelot": "10A",
+      "energy": "high",
+      "lufs": -10.0,
+      "true_peak_dbtp": 0.5,
+      "duration_sec": 390.6,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T14:44:29.214167"
+    },
+    "Black Harmony - Lets Be Lovers.flac": {
+      "artist": "Black Harmony",
+      "title": "Lets Be Lovers",
+      "filename": "Black Harmony - Lets Be Lovers.flac",
+      "path": "/home/andreas/Music/Library/flac/Black Harmony - Lets Be Lovers.flac",
+      "bpm": 147.7,
+      "key": "F major",
+      "camelot": "7B",
+      "energy": "mid",
+      "lufs": -15.7,
+      "true_peak_dbtp": -2.3,
+      "duration_sec": 259.6,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T14:49:00.435958"
+    },
+    "Nídia - Emotions.flac": {
+      "artist": "Nídia",
+      "title": "Emotions",
+      "filename": "Nídia - Emotions.flac",
+      "path": "/home/andreas/Music/Library/flac/Nídia - Emotions.flac",
+      "bpm": 86.1,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -10.7,
+      "true_peak_dbtp": 0.8,
+      "duration_sec": 206.8,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T14:52:38.838973"
+    },
+    "Lorenzo Senni - Canone Infinito.flac": {
+      "artist": "Lorenzo Senni",
+      "title": "Canone Infinito",
+      "filename": "Lorenzo Senni - Canone Infinito.flac",
+      "path": "/home/andreas/Music/Library/flac/Lorenzo Senni - Canone Infinito.flac",
+      "bpm": 90.7,
+      "key": "F# major",
+      "camelot": "2B",
+      "energy": "mid",
+      "lufs": -11.8,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 299.4,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T14:57:48.348713"
+    },
+    "Avalon Emerson - Sandrail Silhouette.flac": {
+      "artist": "Avalon Emerson",
+      "title": "Sandrail Silhouette",
+      "filename": "Avalon Emerson - Sandrail Silhouette.flac",
+      "path": "/home/andreas/Music/Library/flac/Avalon Emerson - Sandrail Silhouette.flac",
+      "bpm": 99.4,
+      "key": "Db major",
+      "camelot": "3B",
+      "energy": "high",
+      "lufs": -9.3,
+      "true_peak_dbtp": 0.3,
+      "duration_sec": 269.4,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T15:02:30.116250"
+    },
+    "Alex Kassian - Strings of Eden.flac": {
+      "artist": "Alex Kassian",
+      "title": "Strings of Eden",
+      "filename": "Alex Kassian - Strings of Eden.flac",
+      "path": "/home/andreas/Music/Library/flac/Alex Kassian - Strings of Eden.flac",
+      "bpm": 120.2,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -13.3,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 517.2,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T15:11:22.324152"
+    },
+    "Domenique Dumont - Enchantia.flac": {
+      "artist": "Domenique Dumont",
+      "title": "Enchantia",
+      "filename": "Domenique Dumont - Enchantia.flac",
+      "path": "/home/andreas/Music/Library/flac/Domenique Dumont - Enchantia.flac",
+      "bpm": 184.6,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -9.8,
+      "true_peak_dbtp": -0.0,
+      "duration_sec": 273.0,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T15:16:07.198542"
+    },
+    "CQNZR. - Kotti.flac": {
+      "artist": "CQNZR.",
+      "title": "Kotti",
+      "filename": "CQNZR. - Kotti.flac",
+      "path": "/home/andreas/Music/Library/flac/CQNZR. - Kotti.flac",
+      "bpm": 94.0,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "high",
+      "lufs": -7.8,
+      "true_peak_dbtp": -0.0,
+      "duration_sec": 457.0,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T15:23:58.568858"
+    },
+    "DjRUM - Turning.flac": {
+      "artist": "DjRUM",
+      "title": "Turning",
+      "filename": "DjRUM - Turning.flac",
+      "path": "/home/andreas/Music/Library/flac/DjRUM - Turning.flac",
+      "bpm": 92.3,
+      "key": "G major",
+      "camelot": "9B",
+      "energy": "high",
+      "lufs": -10.2,
+      "true_peak_dbtp": 0.4,
+      "duration_sec": 174.4,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T15:27:03.566864"
+    },
+    "Maxime Denuc - Hallucinogen.flac": {
+      "artist": "Maxime Denuc",
+      "title": "Hallucinogen",
+      "filename": "Maxime Denuc - Hallucinogen.flac",
+      "path": "/home/andreas/Music/Library/flac/Maxime Denuc - Hallucinogen.flac",
+      "bpm": 110.0,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "mid",
+      "lufs": -13.4,
+      "true_peak_dbtp": -1.0,
+      "duration_sec": 303.7,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T15:32:19.709964"
+    },
+    "Wilson Tanner - Blush.flac": {
+      "artist": "Wilson Tanner",
+      "title": "Blush",
+      "filename": "Wilson Tanner - Blush.flac",
+      "path": "/home/andreas/Music/Library/flac/Wilson Tanner - Blush.flac",
+      "bpm": 68.9,
+      "key": "F# minor",
+      "camelot": "11A",
+      "energy": "mid",
+      "lufs": -13.7,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 230.5,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T15:36:21.864072"
+    },
+    "Flavien Berger - La fête noire.flac": {
+      "artist": "Flavien Berger",
+      "title": "La fête noire",
+      "filename": "Flavien Berger - La fête noire.flac",
+      "path": "/home/andreas/Music/Library/flac/Flavien Berger - La fête noire.flac",
+      "bpm": 161.5,
+      "key": "E major",
+      "camelot": "12B",
+      "energy": "high",
+      "lufs": -10.3,
+      "true_peak_dbtp": 0.0,
+      "duration_sec": 364.3,
+      "playlists": [
+        "PG picks: Old Favs / New Favs 2026"
+      ],
+      "added": "2026-12-26T15:42:40.038974"
     }
   },
-  "updated": "2026-12-24T14:25:00.187062"
+  "updated": "2026-12-26T15:42:40.039041"
 }
