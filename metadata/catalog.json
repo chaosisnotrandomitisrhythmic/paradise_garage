@@ -12961,7 +12961,24 @@
         "PG picks: Old Favs / New Favs 2026"
       ],
       "added": "2026-12-26T15:42:40.038974"
+    },
+    "Land of the Loops - Multi-Family Garage Sale (Bargain-Bin Mix).flac": {
+      "artist": "Land of the Loops",
+      "title": "Multi-Family Garage Sale (Bargain-Bin Mix)",
+      "filename": "Land of the Loops - Multi-Family Garage Sale (Bargain-Bin Mix).flac",
+      "path": "/home/andreas/Music/Library/flac/Land of the Loops - Multi-Family Garage Sale (Bargain-Bin Mix).flac",
+      "bpm": 101.3,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "mid",
+      "lufs": -15.0,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 255.1,
+      "playlists": [
+        "pg record: Land of the Loops"
+      ],
+      "added": "2026-12-27T00:02:03.167936"
     }
   },
-  "updated": "2026-12-26T15:42:40.039041"
+  "updated": "2026-12-27T00:02:03.167970"
 }
