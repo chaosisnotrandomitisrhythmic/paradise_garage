@@ -12978,7 +12978,24 @@
         "pg record: Land of the Loops"
       ],
       "added": "2026-12-27T00:02:03.167936"
+    },
+    "Tiga, Hudson Mohawke, DJ MELL G - BUYBUYSELL (DJ MELL G Remix).flac": {
+      "artist": "Tiga, Hudson Mohawke, DJ MELL G",
+      "title": "BUYBUYSELL (DJ MELL G Remix)",
+      "filename": "Tiga, Hudson Mohawke, DJ MELL G - BUYBUYSELL (DJ MELL G Remix).flac",
+      "path": "/home/andreas/Music/Library/flac/Tiga, Hudson Mohawke, DJ MELL G - BUYBUYSELL (DJ MELL G Remix).flac",
+      "bpm": 132.5,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "high",
+      "lufs": -11.0,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 263.3,
+      "playlists": [
+        "pg record: DJ Mell G remix"
+      ],
+      "added": "2026-12-27T16:36:39.635336"
     }
   },
-  "updated": "2026-12-27T00:02:03.167970"
+  "updated": "2026-12-27T16:36:39.635366"
 }
