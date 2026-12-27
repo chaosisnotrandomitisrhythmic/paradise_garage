@@ -8,6 +8,24 @@ title: Vinyl Want List
 Records to buy. Tick a line once the record is owned; rips then go to
 `metadata/vinyl-rips.md`.
 
+## Moody to Go Bang mix (render 11), for playing it on vinyl
+
+Lowest Discogs price on 27 Dec 2026, before shipping; cheap copies are often worn.
+All eight are on the Discogs wantlist (chaos_isrythmic), so
+[Shop my wants](https://www.discogs.com/sell/mywants) shows every seller at once.
+
+- [ ] Artful Dodger & Romina Johnson – *Movin' Too Fast* 12" (Locked On, 2000), from €5. [release](https://www.discogs.com/release/21744)
+- [ ] Oby Onyioha – *I Want To Feel Your Love* LP (PMG reissue, 2016), €25; has Enjoy Your Life. [release](https://www.discogs.com/release/9356722)
+- [ ] Peech Boys – *Don't Make Me Wait* 12" (West End, 1982), from €2. [release](https://www.discogs.com/release/79900)
+- [ ] Throbbing Gristle – *Mutant Throbbing Gristle* 2LP (NovaMute, 2004), €23; side A Carl Craig Re-Version. [release](https://www.discogs.com/release/241206)
+- [ ] Klein & M.B.O. – *Dirty Talk* 12" (1982), from €2. [release](https://www.discogs.com/release/123218)
+- [ ] The Criminal Minds – *Baptised By Dub* 12" (Kniteforce remaster, 2026), €19; 1992 original €28–33. [release](https://www.discogs.com/release/38197185)
+- [ ] Dinosaur L – *Go Bang! #5 / Clean On Your Bean #1* 12" (Sleeping Bag, 1982), €16; reissues from €13. [release](https://www.discogs.com/release/19135)
+- [ ] Loose Joints – *Is It All Over My Face?* 12" (West End reissue, 2014), €15; 1980 original from €26. [release](https://www.discogs.com/release/5868404)
+
+Already owned: Optimo (New York Noise vol. 1, not the DJ Sample remix), Cavern (Disco Not Disco vol. 1), Digital Tsunami.
+Not on vinyl in the mixed version: Psychic TV – Meet Every Situation Head On (Noise & Mista Luv Mix) is CD only; the 1988 M.E.S.H. 12" has other mixes.
+
 ## Optimal Records, Munich: dig of 22 Dec 2026
 
 Prices are Optimal's Discogs listings on 22 Dec 2026. Listen first:
