@@ -13012,6 +13012,193 @@
         "pg record: Terry Riley"
       ],
       "added": "2026-12-28T00:09:00.063366"
+    },
+    "K Wata - There Will Be Love.flac": {
+      "artist": "K Wata",
+      "title": "There Will Be Love",
+      "filename": "K Wata - There Will Be Love.flac",
+      "path": "/home/andreas/Music/Library/flac/K Wata - There Will Be Love.flac",
+      "bpm": 152.0,
+      "key": "C# minor",
+      "camelot": "12A",
+      "energy": "high",
+      "lufs": -11.5,
+      "true_peak_dbtp": 0.2,
+      "duration_sec": 812.0,
+      "playlists": [
+        "Garrrrita 2026"
+      ],
+      "added": "2026-12-27T22:05:31.689620"
+    },
+    "Andy Stott - Learny by ear.flac": {
+      "artist": "Andy Stott",
+      "title": "Learny by ear",
+      "filename": "Andy Stott - Learny by ear.flac",
+      "path": "/home/andreas/Music/Library/flac/Andy Stott - Learny by ear.flac",
+      "bpm": 152.0,
+      "key": "C# minor",
+      "camelot": "12A",
+      "energy": "high",
+      "lufs": -8.4,
+      "true_peak_dbtp": 1.2,
+      "duration_sec": 322.0,
+      "playlists": [
+        "Garrrrita 2026"
+      ],
+      "added": "2026-12-27T22:16:38.679659"
+    },
+    "Zvrra - Prairie Scrub.flac": {
+      "artist": "Zvrra",
+      "title": "Prairie Scrub",
+      "filename": "Zvrra - Prairie Scrub.flac",
+      "path": "/home/andreas/Music/Library/flac/Zvrra - Prairie Scrub.flac",
+      "bpm": 143.6,
+      "key": "A major",
+      "camelot": "11B",
+      "energy": "high",
+      "lufs": -7.5,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 292.0,
+      "playlists": [
+        "Garrrrita 2026"
+      ],
+      "added": "2026-12-27T22:21:43.359416"
+    },
+    "Erykah Badu, The Alchemist - Next 2 U.flac": {
+      "artist": "Erykah Badu, The Alchemist",
+      "title": "Next 2 U",
+      "filename": "Erykah Badu, The Alchemist - Next 2 U.flac",
+      "path": "/home/andreas/Music/Library/flac/Erykah Badu, The Alchemist - Next 2 U.flac",
+      "bpm": 86.1,
+      "key": "Db major",
+      "camelot": "3B",
+      "energy": "high",
+      "lufs": -8.0,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 178.0,
+      "playlists": [
+        "Garrrrita 2026"
+      ],
+      "added": "2026-12-27T22:24:52.872088"
+    },
+    "Maria Arnal - MADRIGAL.flac": {
+      "artist": "Maria Arnal",
+      "title": "MADRIGAL",
+      "filename": "Maria Arnal - MADRIGAL.flac",
+      "path": "/home/andreas/Music/Library/flac/Maria Arnal - MADRIGAL.flac",
+      "bpm": 120.2,
+      "key": "Eb major",
+      "camelot": "5B",
+      "energy": "high",
+      "lufs": -8.6,
+      "true_peak_dbtp": -0.5,
+      "duration_sec": 149.0,
+      "playlists": [
+        "Garrrrita 2026"
+      ],
+      "added": "2026-12-27T22:27:32.266728"
+    },
+    "Godflesh - Fodder.flac": {
+      "artist": "Godflesh",
+      "title": "Fodder",
+      "filename": "Godflesh - Fodder.flac",
+      "path": "/home/andreas/Music/Library/flac/Godflesh - Fodder.flac",
+      "bpm": 120.2,
+      "key": "A major",
+      "camelot": "11B",
+      "energy": "high",
+      "lufs": -6.7,
+      "true_peak_dbtp": 0.6,
+      "duration_sec": 354.0,
+      "playlists": [
+        "Garrrrita 2026"
+      ],
+      "added": "2026-12-27T22:33:39.668865"
+    },
+    "Deafheaven - Hunter.flac": {
+      "artist": "Deafheaven",
+      "title": "Hunter",
+      "filename": "Deafheaven - Hunter.flac",
+      "path": "/home/andreas/Music/Library/flac/Deafheaven - Hunter.flac",
+      "bpm": 123.0,
+      "key": "C# minor",
+      "camelot": "12A",
+      "energy": "high",
+      "lufs": -5.8,
+      "true_peak_dbtp": 0.9,
+      "duration_sec": 436.0,
+      "playlists": [
+        "Garrrrita 2026"
+      ],
+      "added": "2026-12-27T22:41:10.548411"
+    },
+    "Jimena Amarillo - HE MONTADO UN CIRCO.flac": {
+      "artist": "Jimena Amarillo",
+      "title": "HE MONTADO UN CIRCO",
+      "filename": "Jimena Amarillo - HE MONTADO UN CIRCO.flac",
+      "path": "/home/andreas/Music/Library/flac/Jimena Amarillo - HE MONTADO UN CIRCO.flac",
+      "bpm": 114.8,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -6.5,
+      "true_peak_dbtp": 1.0,
+      "duration_sec": 186.0,
+      "playlists": [
+        "Garrrrita 2026"
+      ],
+      "added": "2026-12-27T22:44:27.283043"
+    },
+    "Wolves In The Throne Room - Ghosts Among The Obelisks.flac": {
+      "artist": "Wolves In The Throne Room",
+      "title": "Ghosts Among The Obelisks",
+      "filename": "Wolves In The Throne Room - Ghosts Among The Obelisks.flac",
+      "path": "/home/andreas/Music/Library/flac/Wolves In The Throne Room - Ghosts Among The Obelisks.flac",
+      "bpm": 161.5,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "high",
+      "lufs": -6.4,
+      "true_peak_dbtp": -0.3,
+      "duration_sec": 520.0,
+      "playlists": [
+        "Garrrrita 2026"
+      ],
+      "added": "2026-12-27T22:49:50.524058"
+    },
+    "Swans - Newly Sentient Being (Live).flac": {
+      "artist": "Swans",
+      "title": "Newly Sentient Being (Live)",
+      "filename": "Swans - Newly Sentient Being (Live).flac",
+      "path": "/home/andreas/Music/Library/flac/Swans - Newly Sentient Being (Live).flac",
+      "bpm": 126.0,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -11.0,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 3203.0,
+      "playlists": [
+        "Garrrrita 2026"
+      ],
+      "added": "2026-12-27T23:44:47.878434"
+    },
+    "Denzel Curry, Kenny Beats, Yebba - DIFFERENCE [Feat. Yebba].flac": {
+      "artist": "Denzel Curry, Kenny Beats, Yebba",
+      "title": "DIFFERENCE [Feat. Yebba]",
+      "filename": "Denzel Curry, Kenny Beats, Yebba - DIFFERENCE [Feat. Yebba].flac",
+      "path": "/home/andreas/Music/Library/flac/Denzel Curry, Kenny Beats, Yebba - DIFFERENCE [Feat. Yebba].flac",
+      "bpm": 97.5,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -7.4,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 168.0,
+      "playlists": [
+        "Garrrrita 2026"
+      ],
+      "added": "2026-12-27T23:57:02.295819"
     }
   },
   "updated": "2026-12-28T00:09:00.063396"
