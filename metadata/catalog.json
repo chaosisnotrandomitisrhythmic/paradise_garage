@@ -12995,7 +12995,24 @@
         "pg record: DJ Mell G remix"
       ],
       "added": "2026-12-27T16:36:39.635336"
+    },
+    "Terry Riley - Celestial Valley.flac": {
+      "artist": "Terry Riley",
+      "title": "Celestial Valley",
+      "filename": "Terry Riley - Celestial Valley.flac",
+      "path": "/home/andreas/Music/Library/flac/Terry Riley - Celestial Valley.flac",
+      "bpm": 147.7,
+      "key": "B minor",
+      "camelot": "10A",
+      "energy": "mid",
+      "lufs": -15.6,
+      "true_peak_dbtp": -1.6,
+      "duration_sec": 693.7,
+      "playlists": [
+        "pg record: Terry Riley"
+      ],
+      "added": "2026-12-28T00:09:00.063366"
     }
   },
-  "updated": "2026-12-27T16:36:39.635366"
+  "updated": "2026-12-28T00:09:00.063396"
 }
