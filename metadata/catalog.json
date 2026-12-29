@@ -13199,7 +13199,551 @@
         "Garrrrita 2026"
       ],
       "added": "2026-12-27T23:57:02.295819"
+    },
+    "LOS HERMANOS - Queztal.flac": {
+      "artist": "LOS HERMANOS",
+      "title": "Queztal",
+      "filename": "LOS HERMANOS - Queztal.flac",
+      "path": "/home/andreas/Music/Library/flac/LOS HERMANOS - Queztal.flac",
+      "bpm": 129.2,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "mid",
+      "lufs": -14.0,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 398.0,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T19:16:16.551236"
+    },
+    "The Astec Mystic - Jaguar.flac": {
+      "artist": "The Astec Mystic",
+      "title": "Jaguar",
+      "filename": "The Astec Mystic - Jaguar.flac",
+      "path": "/home/andreas/Music/Library/flac/The Astec Mystic - Jaguar.flac",
+      "bpm": 136.0,
+      "key": "F major",
+      "camelot": "7B",
+      "energy": "high",
+      "lufs": -7.7,
+      "true_peak_dbtp": 0.4,
+      "duration_sec": 399.0,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T19:23:09.096033"
+    },
+    "Los Hermanos - Birth of 3000.flac": {
+      "artist": "Los Hermanos",
+      "title": "Birth of 3000",
+      "filename": "Los Hermanos - Birth of 3000.flac",
+      "path": "/home/andreas/Music/Library/flac/Los Hermanos - Birth of 3000.flac",
+      "bpm": 129.2,
+      "key": "Eb major",
+      "camelot": "5B",
+      "energy": "high",
+      "lufs": -9.8,
+      "true_peak_dbtp": 0.7,
+      "duration_sec": 312.9,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T19:28:34.267433"
+    },
+    "Los Hermanos - Resurrection.flac": {
+      "artist": "Los Hermanos",
+      "title": "Resurrection",
+      "filename": "Los Hermanos - Resurrection.flac",
+      "path": "/home/andreas/Music/Library/flac/Los Hermanos - Resurrection.flac",
+      "bpm": 136.0,
+      "key": "Eb major",
+      "camelot": "5B",
+      "energy": "high",
+      "lufs": -8.9,
+      "true_peak_dbtp": 1.6,
+      "duration_sec": 300.5,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T19:33:47.323654"
+    },
+    "Los Hermanos - Tescat.flac": {
+      "artist": "Los Hermanos",
+      "title": "Tescat",
+      "filename": "Los Hermanos - Tescat.flac",
+      "path": "/home/andreas/Music/Library/flac/Los Hermanos - Tescat.flac",
+      "bpm": 139.7,
+      "key": "Ab major",
+      "camelot": "4B",
+      "energy": "high",
+      "lufs": -9.9,
+      "true_peak_dbtp": 0.6,
+      "duration_sec": 336.4,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T19:39:36.776922"
+    },
+    "Los Hermanos - In Deeper Presence.flac": {
+      "artist": "Los Hermanos",
+      "title": "In Deeper Presence",
+      "filename": "Los Hermanos - In Deeper Presence.flac",
+      "path": "/home/andreas/Music/Library/flac/Los Hermanos - In Deeper Presence.flac",
+      "bpm": 132.5,
+      "key": "Ab major",
+      "camelot": "4B",
+      "energy": "high",
+      "lufs": -9.2,
+      "true_peak_dbtp": 1.1,
+      "duration_sec": 275.2,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T19:44:24.109455"
+    },
+    "LOS HERMANOS - Return of the Dragon (Los Hermanos Remix).flac": {
+      "artist": "LOS HERMANOS",
+      "title": "Return of the Dragon (Los Hermanos Remix)",
+      "filename": "LOS HERMANOS - Return of the Dragon (Los Hermanos Remix).flac",
+      "path": "/home/andreas/Music/Library/flac/LOS HERMANOS - Return of the Dragon (Los Hermanos Remix).flac",
+      "bpm": 132.5,
+      "key": "B minor",
+      "camelot": "10A",
+      "energy": "mid",
+      "lufs": -16.1,
+      "true_peak_dbtp": 0.0,
+      "duration_sec": 252.5,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T19:48:48.137229"
+    },
+    "LOS HERMANOS - Remember Detroit.flac": {
+      "artist": "LOS HERMANOS",
+      "title": "Remember Detroit",
+      "filename": "LOS HERMANOS - Remember Detroit.flac",
+      "path": "/home/andreas/Music/Library/flac/LOS HERMANOS - Remember Detroit.flac",
+      "bpm": 129.2,
+      "key": "E major",
+      "camelot": "12B",
+      "energy": "high",
+      "lufs": -7.8,
+      "true_peak_dbtp": 2.1,
+      "duration_sec": 345.9,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T19:54:46.616235"
+    },
+    "LOS HERMANOS - Midnight In Madrid.flac": {
+      "artist": "LOS HERMANOS",
+      "title": "Midnight In Madrid",
+      "filename": "LOS HERMANOS - Midnight In Madrid.flac",
+      "path": "/home/andreas/Music/Library/flac/LOS HERMANOS - Midnight In Madrid.flac",
+      "bpm": 129.2,
+      "key": "F minor",
+      "camelot": "4A",
+      "energy": "high",
+      "lufs": -8.0,
+      "true_peak_dbtp": 1.3,
+      "duration_sec": 274.3,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T19:59:32.743085"
+    },
+    "Galaxy 2 Galaxy - Hi-Tech Jazz.flac": {
+      "artist": "Galaxy 2 Galaxy",
+      "title": "Hi-Tech Jazz",
+      "filename": "Galaxy 2 Galaxy - Hi-Tech Jazz.flac",
+      "path": "/home/andreas/Music/Library/flac/Galaxy 2 Galaxy - Hi-Tech Jazz.flac",
+      "bpm": 126.0,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "mid",
+      "lufs": -14.6,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 336.2,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T20:05:21.459170"
+    },
+    "Galaxy 2 Galaxy - Journey of the Dragons.flac": {
+      "artist": "Galaxy 2 Galaxy",
+      "title": "Journey of the Dragons",
+      "filename": "Galaxy 2 Galaxy - Journey of the Dragons.flac",
+      "path": "/home/andreas/Music/Library/flac/Galaxy 2 Galaxy - Journey of the Dragons.flac",
+      "bpm": 103.4,
+      "key": "B minor",
+      "camelot": "10A",
+      "energy": "low",
+      "lufs": -21.6,
+      "true_peak_dbtp": -3.4,
+      "duration_sec": 403.7,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T20:12:18.909552"
+    },
+    "Galaxy 2 Galaxy - Return Of The Dragons.flac": {
+      "artist": "Galaxy 2 Galaxy",
+      "title": "Return Of The Dragons",
+      "filename": "Galaxy 2 Galaxy - Return Of The Dragons.flac",
+      "path": "/home/andreas/Music/Library/flac/Galaxy 2 Galaxy - Return Of The Dragons.flac",
+      "bpm": 129.2,
+      "key": "B minor",
+      "camelot": "10A",
+      "energy": "high",
+      "lufs": -12.6,
+      "true_peak_dbtp": -0.0,
+      "duration_sec": 434.0,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T20:19:47.325188"
+    },
+    "Galaxy 2 Galaxy - Jupiter Jazz.flac": {
+      "artist": "Galaxy 2 Galaxy",
+      "title": "Jupiter Jazz",
+      "filename": "Galaxy 2 Galaxy - Jupiter Jazz.flac",
+      "path": "/home/andreas/Music/Library/flac/Galaxy 2 Galaxy - Jupiter Jazz.flac",
+      "bpm": 126.0,
+      "key": "C major",
+      "camelot": "8B",
+      "energy": "high",
+      "lufs": -12.9,
+      "true_peak_dbtp": 0.2,
+      "duration_sec": 270.7,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T20:24:29.813579"
+    },
+    "Galaxy 2 Galaxy - Amazon.flac": {
+      "artist": "Galaxy 2 Galaxy",
+      "title": "Amazon",
+      "filename": "Galaxy 2 Galaxy - Amazon.flac",
+      "path": "/home/andreas/Music/Library/flac/Galaxy 2 Galaxy - Amazon.flac",
+      "bpm": 132.5,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "mid",
+      "lufs": -13.5,
+      "true_peak_dbtp": -0.3,
+      "duration_sec": 275.7,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T20:29:17.208839"
+    },
+    "Galaxy 2 Galaxy, Cornelius Harris, Christa Robinson, DJ Dex - Transition.flac": {
+      "artist": "Galaxy 2 Galaxy, Cornelius Harris, Christa Robinson, DJ Dex",
+      "title": "Transition",
+      "filename": "Galaxy 2 Galaxy, Cornelius Harris, Christa Robinson, DJ Dex - Transition.flac",
+      "path": "/home/andreas/Music/Library/flac/Galaxy 2 Galaxy, Cornelius Harris, Christa Robinson, DJ Dex - Transition.flac",
+      "bpm": 129.2,
+      "key": "F major",
+      "camelot": "7B",
+      "energy": "high",
+      "lufs": -12.6,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 385.4,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T20:35:55.742735"
+    },
+    "Galaxy 2 Galaxy - Star Sailing.flac": {
+      "artist": "Galaxy 2 Galaxy",
+      "title": "Star Sailing",
+      "filename": "Galaxy 2 Galaxy - Star Sailing.flac",
+      "path": "/home/andreas/Music/Library/flac/Galaxy 2 Galaxy - Star Sailing.flac",
+      "bpm": 126.0,
+      "key": "A major",
+      "camelot": "11B",
+      "energy": "mid",
+      "lufs": -15.5,
+      "true_peak_dbtp": -0.4,
+      "duration_sec": 391.7,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T20:42:40.584084"
+    },
+    "Galaxy 2 Galaxy - Timeline.flac": {
+      "artist": "Galaxy 2 Galaxy",
+      "title": "Timeline",
+      "filename": "Galaxy 2 Galaxy - Timeline.flac",
+      "path": "/home/andreas/Music/Library/flac/Galaxy 2 Galaxy - Timeline.flac",
+      "bpm": 126.0,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "mid",
+      "lufs": -13.0,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 395.1,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T20:49:28.944142"
+    },
+    "Galaxy 2 Galaxy - Inspiration.flac": {
+      "artist": "Galaxy 2 Galaxy",
+      "title": "Inspiration",
+      "filename": "Galaxy 2 Galaxy - Inspiration.flac",
+      "path": "/home/andreas/Music/Library/flac/Galaxy 2 Galaxy - Inspiration.flac",
+      "bpm": 68.9,
+      "key": "Ab major",
+      "camelot": "4B",
+      "energy": "mid",
+      "lufs": -17.1,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 392.6,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T20:56:14.783278"
+    },
+    "Galaxy 2 Galaxy, Paula McPheirson - First Galactic Baptist Church.flac": {
+      "artist": "Galaxy 2 Galaxy, Paula McPheirson",
+      "title": "First Galactic Baptist Church",
+      "filename": "Galaxy 2 Galaxy, Paula McPheirson - First Galactic Baptist Church.flac",
+      "path": "/home/andreas/Music/Library/flac/Galaxy 2 Galaxy, Paula McPheirson - First Galactic Baptist Church.flac",
+      "bpm": 132.5,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -12.9,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 432.0,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T21:03:40.439810"
+    },
+    "Underground Resistance - Afrogermanic.flac": {
+      "artist": "Underground Resistance",
+      "title": "Afrogermanic",
+      "filename": "Underground Resistance - Afrogermanic.flac",
+      "path": "/home/andreas/Music/Library/flac/Underground Resistance - Afrogermanic.flac",
+      "bpm": 99.4,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "high",
+      "lufs": -10.9,
+      "true_peak_dbtp": 0.5,
+      "duration_sec": 315.7,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T21:09:08.464501"
+    },
+    "Underground Resistance - Mi Raza.flac": {
+      "artist": "Underground Resistance",
+      "title": "Mi Raza",
+      "filename": "Underground Resistance - Mi Raza.flac",
+      "path": "/home/andreas/Music/Library/flac/Underground Resistance - Mi Raza.flac",
+      "bpm": 152.0,
+      "key": "F# minor",
+      "camelot": "11A",
+      "energy": "high",
+      "lufs": -10.4,
+      "true_peak_dbtp": 0.5,
+      "duration_sec": 311.9,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T21:14:32.885166"
+    },
+    "Underground Resistance, Nomadico - The Final Frontier (Nomadico Remix).flac": {
+      "artist": "Underground Resistance, Nomadico",
+      "title": "The Final Frontier (Nomadico Remix)",
+      "filename": "Underground Resistance, Nomadico - The Final Frontier (Nomadico Remix).flac",
+      "path": "/home/andreas/Music/Library/flac/Underground Resistance, Nomadico - The Final Frontier (Nomadico Remix).flac",
+      "bpm": 92.3,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -11.9,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 417.5,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T21:21:44.275308"
+    },
+    "Suburban Knight - The Art of Stalking (Original Version).flac": {
+      "artist": "Suburban Knight",
+      "title": "The Art of Stalking (Original Version)",
+      "filename": "Suburban Knight - The Art of Stalking (Original Version).flac",
+      "path": "/home/andreas/Music/Library/flac/Suburban Knight - The Art of Stalking (Original Version).flac",
+      "bpm": 126.0,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -13.2,
+      "true_peak_dbtp": -0.4,
+      "duration_sec": 340.3,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T21:27:37.232492"
+    },
+    "Drexciya - Wavejumper.flac": {
+      "artist": "Drexciya",
+      "title": "Wavejumper",
+      "filename": "Drexciya - Wavejumper.flac",
+      "path": "/home/andreas/Music/Library/flac/Drexciya - Wavejumper.flac",
+      "bpm": 126.0,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -12.1,
+      "true_peak_dbtp": 0.7,
+      "duration_sec": 400.2,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T21:34:30.666116"
+    },
+    "Ican - Pa' Mi Gente (Vocal Mix).flac": {
+      "artist": "Ican",
+      "title": "Pa' Mi Gente (Vocal Mix)",
+      "filename": "Ican - Pa' Mi Gente (Vocal Mix).flac",
+      "path": "/home/andreas/Music/Library/flac/Ican - Pa' Mi Gente (Vocal Mix).flac",
+      "bpm": 129.2,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "high",
+      "lufs": -11.1,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 350.0,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T21:40:33.608994"
+    },
+    "Ican - Caminos del Niño (Original).flac": {
+      "artist": "Ican",
+      "title": "Caminos del Niño (Original)",
+      "filename": "Ican - Caminos del Niño (Original).flac",
+      "path": "/home/andreas/Music/Library/flac/Ican - Caminos del Niño (Original).flac",
+      "bpm": 129.2,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -10.5,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 457.1,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T21:48:26.268048"
+    },
+    "Santiago Salazar - Arcade.flac": {
+      "artist": "Santiago Salazar",
+      "title": "Arcade",
+      "filename": "Santiago Salazar - Arcade.flac",
+      "path": "/home/andreas/Music/Library/flac/Santiago Salazar - Arcade.flac",
+      "bpm": 126.0,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -11.7,
+      "true_peak_dbtp": -1.8,
+      "duration_sec": 379.7,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T21:55:00.126654"
+    },
+    "Esteban Adame - Rise and Shine.flac": {
+      "artist": "Esteban Adame",
+      "title": "Rise and Shine",
+      "filename": "Esteban Adame - Rise and Shine.flac",
+      "path": "/home/andreas/Music/Library/flac/Esteban Adame - Rise and Shine.flac",
+      "bpm": 126.0,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -10.0,
+      "true_peak_dbtp": -0.6,
+      "duration_sec": 336.7,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T22:00:50.476065"
+    },
+    "Octave One - Blackwater (128 full strings vocal mix).flac": {
+      "artist": "Octave One",
+      "title": "Blackwater (128 full strings vocal mix)",
+      "filename": "Octave One - Blackwater (128 full strings vocal mix).flac",
+      "path": "/home/andreas/Music/Library/flac/Octave One - Blackwater (128 full strings vocal mix).flac",
+      "bpm": 129.2,
+      "key": "F minor",
+      "camelot": "4A",
+      "energy": "high",
+      "lufs": -9.7,
+      "true_peak_dbtp": 1.3,
+      "duration_sec": 518.9,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T22:09:45.238482"
+    },
+    "Jeff Mills - The Bells.flac": {
+      "artist": "Jeff Mills",
+      "title": "The Bells",
+      "filename": "Jeff Mills - The Bells.flac",
+      "path": "/home/andreas/Music/Library/flac/Jeff Mills - The Bells.flac",
+      "bpm": 136.0,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -11.0,
+      "true_peak_dbtp": 0.0,
+      "duration_sec": 289.2,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T22:14:47.421245"
+    },
+    "Robert Hood - Minus.flac": {
+      "artist": "Robert Hood",
+      "title": "Minus",
+      "filename": "Robert Hood - Minus.flac",
+      "path": "/home/andreas/Music/Library/flac/Robert Hood - Minus.flac",
+      "bpm": 139.7,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "mid",
+      "lufs": -15.3,
+      "true_peak_dbtp": -2.0,
+      "duration_sec": 322.5,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T22:20:23.068618"
+    },
+    "Unbalance, Rolando - Voice Dub (Remix).flac": {
+      "artist": "Unbalance, Rolando",
+      "title": "Voice Dub (Remix)",
+      "filename": "Unbalance, Rolando - Voice Dub (Remix).flac",
+      "path": "/home/andreas/Music/Library/flac/Unbalance, Rolando - Voice Dub (Remix).flac",
+      "bpm": 129.2,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -9.6,
+      "true_peak_dbtp": 0.4,
+      "duration_sec": 364.1,
+      "playlists": [
+        "Detroit: Los Hermanos, UR and family"
+      ],
+      "added": "2026-12-28T22:27:34.076261"
     }
   },
-  "updated": "2026-12-28T00:09:00.063396"
+  "updated": "2026-12-28T22:27:34.076299"
 }
