@@ -13743,7 +13743,636 @@
         "Detroit: Los Hermanos, UR and family"
       ],
       "added": "2026-12-28T22:27:34.076261"
+    },
+    "Bitter Babe - Como me Miras.flac": {
+      "artist": "Bitter Babe",
+      "title": "Como me Miras",
+      "filename": "Bitter Babe - Como me Miras.flac",
+      "path": "/home/andreas/Music/Library/flac/Bitter Babe - Como me Miras.flac",
+      "bpm": 136.0,
+      "key": "F major",
+      "camelot": "7B",
+      "energy": "high",
+      "lufs": -9.9,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 196.0,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T22:31:32.858478"
+    },
+    "Nick León - Latigazo.flac": {
+      "artist": "Nick León",
+      "title": "Latigazo",
+      "filename": "Nick León - Latigazo.flac",
+      "path": "/home/andreas/Music/Library/flac/Nick León - Latigazo.flac",
+      "bpm": 132.5,
+      "key": "Db major",
+      "camelot": "3B",
+      "energy": "high",
+      "lufs": -10.0,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 252.0,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T22:35:57.581941"
+    },
+    "Bitter Babe, Nick León - Tu Castigo.flac": {
+      "artist": "Bitter Babe, Nick León",
+      "title": "Tu Castigo",
+      "filename": "Bitter Babe, Nick León - Tu Castigo.flac",
+      "path": "/home/andreas/Music/Library/flac/Bitter Babe, Nick León - Tu Castigo.flac",
+      "bpm": 132.5,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -10.2,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 207.0,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T22:39:35.481912"
+    },
+    "Bitter Babe, Nick León - SMS_229-305.flac": {
+      "artist": "Bitter Babe, Nick León",
+      "title": "SMS_229-305",
+      "filename": "Bitter Babe, Nick León - SMS_229-305.flac",
+      "path": "/home/andreas/Music/Library/flac/Bitter Babe, Nick León - SMS_229-305.flac",
+      "bpm": 139.7,
+      "key": "C minor",
+      "camelot": "5A",
+      "energy": "high",
+      "lufs": -9.6,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 220.0,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T22:43:27.225355"
+    },
+    "Bitter Babe, Nick León, Simo Cell - Tu Castigo (Simo Cell Remix).flac": {
+      "artist": "Bitter Babe, Nick León, Simo Cell",
+      "title": "Tu Castigo (Simo Cell Remix)",
+      "filename": "Bitter Babe, Nick León, Simo Cell - Tu Castigo (Simo Cell Remix).flac",
+      "path": "/home/andreas/Music/Library/flac/Bitter Babe, Nick León, Simo Cell - Tu Castigo (Simo Cell Remix).flac",
+      "bpm": 139.7,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "high",
+      "lufs": -10.3,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 278.0,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T22:48:17.698259"
+    },
+    "Nick León, Bitter Babe - Gøce.flac": {
+      "artist": "Nick León, Bitter Babe",
+      "title": "Gøce",
+      "filename": "Nick León, Bitter Babe - Gøce.flac",
+      "path": "/home/andreas/Music/Library/flac/Nick León, Bitter Babe - Gøce.flac",
+      "bpm": 139.7,
+      "key": "C minor",
+      "camelot": "5A",
+      "energy": "high",
+      "lufs": -8.7,
+      "true_peak_dbtp": -1.0,
+      "duration_sec": 270.9,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T22:53:01.032761"
+    },
+    "Nick León, Bitter Babe - Delirio.flac": {
+      "artist": "Nick León, Bitter Babe",
+      "title": "Delirio",
+      "filename": "Nick León, Bitter Babe - Delirio.flac",
+      "path": "/home/andreas/Music/Library/flac/Nick León, Bitter Babe - Delirio.flac",
+      "bpm": 69.8,
+      "key": "C minor",
+      "camelot": "5A",
+      "energy": "high",
+      "lufs": -8.9,
+      "true_peak_dbtp": -0.6,
+      "duration_sec": 267.4,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T22:57:41.024267"
+    },
+    "Nick León, Bitter Babe - Tranki.flac": {
+      "artist": "Nick León, Bitter Babe",
+      "title": "Tranki",
+      "filename": "Nick León, Bitter Babe - Tranki.flac",
+      "path": "/home/andreas/Music/Library/flac/Nick León, Bitter Babe - Tranki.flac",
+      "bpm": 66.3,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -8.5,
+      "true_peak_dbtp": -0.8,
+      "duration_sec": 234.6,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:01:59.884996"
+    },
+    "Nick León, Bitter Babe, DE SCHUURMAN - Gøce (De Schuurman Remix).flac": {
+      "artist": "Nick León, Bitter Babe, DE SCHUURMAN",
+      "title": "Gøce (De Schuurman Remix)",
+      "filename": "Nick León, Bitter Babe, DE SCHUURMAN - Gøce (De Schuurman Remix).flac",
+      "path": "/home/andreas/Music/Library/flac/Nick León, Bitter Babe, DE SCHUURMAN - Gøce (De Schuurman Remix).flac",
+      "bpm": 139.7,
+      "key": "F# minor",
+      "camelot": "11A",
+      "energy": "high",
+      "lufs": -8.9,
+      "true_peak_dbtp": -0.9,
+      "duration_sec": 306.9,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:07:19.630773"
+    },
+    "Nick León, Bitter Babe, DJ Python - Delirio (DJ Python Remix).flac": {
+      "artist": "Nick León, Bitter Babe, DJ Python",
+      "title": "Delirio (DJ Python Remix)",
+      "filename": "Nick León, Bitter Babe, DJ Python - Delirio (DJ Python Remix).flac",
+      "path": "/home/andreas/Music/Library/flac/Nick León, Bitter Babe, DJ Python - Delirio (DJ Python Remix).flac",
+      "bpm": 114.8,
+      "key": "C major",
+      "camelot": "8B",
+      "energy": "high",
+      "lufs": -10.1,
+      "true_peak_dbtp": -0.7,
+      "duration_sec": 298.8,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:12:31.576520"
+    },
+    "Bitter Babe - Nadie lo puede parar.flac": {
+      "artist": "Bitter Babe",
+      "title": "Nadie lo puede parar",
+      "filename": "Bitter Babe - Nadie lo puede parar.flac",
+      "path": "/home/andreas/Music/Library/flac/Bitter Babe - Nadie lo puede parar.flac",
+      "bpm": 139.7,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -8.9,
+      "true_peak_dbtp": -0.3,
+      "duration_sec": 222.7,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:16:26.138697"
+    },
+    "Bitter Babe - Gimme.flac": {
+      "artist": "Bitter Babe",
+      "title": "Gimme",
+      "filename": "Bitter Babe - Gimme.flac",
+      "path": "/home/andreas/Music/Library/flac/Bitter Babe - Gimme.flac",
+      "bpm": 139.7,
+      "key": "G major",
+      "camelot": "9B",
+      "energy": "high",
+      "lufs": -8.6,
+      "true_peak_dbtp": 0.7,
+      "duration_sec": 121.2,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:18:37.596867"
+    },
+    "Bitter Babe, Nick León - Ecotone.flac": {
+      "artist": "Bitter Babe, Nick León",
+      "title": "Ecotone",
+      "filename": "Bitter Babe, Nick León - Ecotone.flac",
+      "path": "/home/andreas/Music/Library/flac/Bitter Babe, Nick León - Ecotone.flac",
+      "bpm": 84.7,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "mid",
+      "lufs": -14.3,
+      "true_peak_dbtp": -0.4,
+      "duration_sec": 347.7,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:24:39.384915"
+    },
+    "Merca Bae, Bitter Babe - Solsticio.flac": {
+      "artist": "Merca Bae, Bitter Babe",
+      "title": "Solsticio",
+      "filename": "Merca Bae, Bitter Babe - Solsticio.flac",
+      "path": "/home/andreas/Music/Library/flac/Merca Bae, Bitter Babe - Solsticio.flac",
+      "bpm": 143.6,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "high",
+      "lufs": -10.0,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 233.4,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:28:44.629302"
+    },
+    "Florentino, Isabella Lovestory, MC Buzzz, Nick León, Bitter Babe, Mc Baby Perigosa - Fuego (Bitter Babe & Nick León Remix).flac": {
+      "artist": "Florentino, Isabella Lovestory, MC Buzzz, Nick León, Bitter Babe, Mc Baby Perigosa",
+      "title": "Fuego (Bitter Babe & Nick León Remix)",
+      "filename": "Florentino, Isabella Lovestory, MC Buzzz, Nick León, Bitter Babe, Mc Baby Perigosa - Fuego (Bitter Babe & Nick León Remix).flac",
+      "path": "/home/andreas/Music/Library/flac/Florentino, Isabella Lovestory, MC Buzzz, Nick León, Bitter Babe, Mc Baby Perigosa - Fuego (Bitter Babe & Nick León Remix).flac",
+      "bpm": 68.0,
+      "key": "Eb major",
+      "camelot": "5B",
+      "energy": "high",
+      "lufs": -9.9,
+      "true_peak_dbtp": 0.1,
+      "duration_sec": 317.6,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:34:15.588721"
+    },
+    "Rilla, Bitter Babe - Magatama (Bitter Babe Remix).flac": {
+      "artist": "Rilla, Bitter Babe",
+      "title": "Magatama (Bitter Babe Remix)",
+      "filename": "Rilla, Bitter Babe - Magatama (Bitter Babe Remix).flac",
+      "path": "/home/andreas/Music/Library/flac/Rilla, Bitter Babe - Magatama (Bitter Babe Remix).flac",
+      "bpm": 126.0,
+      "key": "F# minor",
+      "camelot": "11A",
+      "energy": "high",
+      "lufs": -7.1,
+      "true_peak_dbtp": 0.4,
+      "duration_sec": 181.3,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:37:27.852244"
+    },
+    "MJ Nebreda, Bitter Babe - Organic.flac": {
+      "artist": "MJ Nebreda, Bitter Babe",
+      "title": "Organic",
+      "filename": "MJ Nebreda, Bitter Babe - Organic.flac",
+      "path": "/home/andreas/Music/Library/flac/MJ Nebreda, Bitter Babe - Organic.flac",
+      "bpm": 129.2,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -9.7,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 198.7,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:40:58.345427"
+    },
+    "Obeka, Bryte, Bitter Babe - Ya Betta (Bitter Babe Remix).flac": {
+      "artist": "Obeka, Bryte, Bitter Babe",
+      "title": "Ya Betta (Bitter Babe Remix)",
+      "filename": "Obeka, Bryte, Bitter Babe - Ya Betta (Bitter Babe Remix).flac",
+      "path": "/home/andreas/Music/Library/flac/Obeka, Bryte, Bitter Babe - Ya Betta (Bitter Babe Remix).flac",
+      "bpm": 136.0,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -13.2,
+      "true_peak_dbtp": -0.5,
+      "duration_sec": 202.7,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:44:32.855353"
+    },
+    "RONI, Bitter Babe - celestial (Bitter Babe Remix).flac": {
+      "artist": "RONI, Bitter Babe",
+      "title": "celestial (Bitter Babe Remix)",
+      "filename": "RONI, Bitter Babe - celestial (Bitter Babe Remix).flac",
+      "path": "/home/andreas/Music/Library/flac/RONI, Bitter Babe - celestial (Bitter Babe Remix).flac",
+      "bpm": 147.7,
+      "key": "D minor",
+      "camelot": "7A",
+      "energy": "high",
+      "lufs": -8.7,
+      "true_peak_dbtp": 0.2,
+      "duration_sec": 248.8,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:48:54.783560"
+    },
+    "Renslink - Pull On....flac": {
+      "artist": "Renslink",
+      "title": "Pull On...",
+      "filename": "Renslink - Pull On....flac",
+      "path": "/home/andreas/Music/Library/flac/Renslink - Pull On....flac",
+      "bpm": 139.7,
+      "key": "D major",
+      "camelot": "10B",
+      "energy": "high",
+      "lufs": -10.8,
+      "true_peak_dbtp": -1.6,
+      "duration_sec": 290.0,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:53:58.201358"
+    },
+    "Siu Mata - Nuna.flac": {
+      "artist": "Siu Mata",
+      "title": "Nuna",
+      "filename": "Siu Mata - Nuna.flac",
+      "path": "/home/andreas/Music/Library/flac/Siu Mata - Nuna.flac",
+      "bpm": 68.0,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -9.9,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 292.7,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-28T23:59:04.622343"
+    },
+    "Siu Mata, Amor Satyr - Twinkle.flac": {
+      "artist": "Siu Mata, Amor Satyr",
+      "title": "Twinkle",
+      "filename": "Siu Mata, Amor Satyr - Twinkle.flac",
+      "path": "/home/andreas/Music/Library/flac/Siu Mata, Amor Satyr - Twinkle.flac",
+      "bpm": 74.9,
+      "key": "E minor",
+      "camelot": "9A",
+      "energy": "high",
+      "lufs": -9.9,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 331.1,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T00:04:48.479295"
+    },
+    "Coffintexts - I Like The Way She's Moving.flac": {
+      "artist": "Coffintexts",
+      "title": "I Like The Way She's Moving",
+      "filename": "Coffintexts - I Like The Way She's Moving.flac",
+      "path": "/home/andreas/Music/Library/flac/Coffintexts - I Like The Way She's Moving.flac",
+      "bpm": 136.0,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "high",
+      "lufs": -9.8,
+      "true_peak_dbtp": -0.1,
+      "duration_sec": 338.1,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T00:10:39.718456"
+    },
+    "Coffintexts - 88 ST.flac": {
+      "artist": "Coffintexts",
+      "title": "88 ST",
+      "filename": "Coffintexts - 88 ST.flac",
+      "path": "/home/andreas/Music/Library/flac/Coffintexts - 88 ST.flac",
+      "bpm": 136.0,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -7.4,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 272.2,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T00:15:24.557290"
+    },
+    "Deetron - Batuque.flac": {
+      "artist": "Deetron",
+      "title": "Batuque",
+      "filename": "Deetron - Batuque.flac",
+      "path": "/home/andreas/Music/Library/flac/Deetron - Batuque.flac",
+      "bpm": 136.0,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -7.9,
+      "true_peak_dbtp": -0.0,
+      "duration_sec": 296.5,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T00:20:33.257946"
+    },
+    "BZZHOUND, Clementaum - BOTA DURO.flac": {
+      "artist": "BZZHOUND, Clementaum",
+      "title": "BOTA DURO",
+      "filename": "BZZHOUND, Clementaum - BOTA DURO.flac",
+      "path": "/home/andreas/Music/Library/flac/BZZHOUND, Clementaum - BOTA DURO.flac",
+      "bpm": 143.6,
+      "key": "C minor",
+      "camelot": "5A",
+      "energy": "high",
+      "lufs": -7.2,
+      "true_peak_dbtp": 0.7,
+      "duration_sec": 211.9,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T00:24:16.789594"
+    },
+    "Regal86 - Close.flac": {
+      "artist": "Regal86",
+      "title": "Close",
+      "filename": "Regal86 - Close.flac",
+      "path": "/home/andreas/Music/Library/flac/Regal86 - Close.flac",
+      "bpm": 136.0,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -9.0,
+      "true_peak_dbtp": -0.3,
+      "duration_sec": 312.9,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T00:29:42.051737"
+    },
+    "DJ Double Oh! - Tidal-Skinn.flac": {
+      "artist": "DJ Double Oh!",
+      "title": "Tidal-Skinn",
+      "filename": "DJ Double Oh! - Tidal-Skinn.flac",
+      "path": "/home/andreas/Music/Library/flac/DJ Double Oh! - Tidal-Skinn.flac",
+      "bpm": 139.7,
+      "key": "D# minor",
+      "camelot": "2A",
+      "energy": "high",
+      "lufs": -10.2,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 301.7,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T00:34:56.694298"
+    },
+    "DJ Double Oh! - Nocturnxs.flac": {
+      "artist": "DJ Double Oh!",
+      "title": "Nocturnxs",
+      "filename": "DJ Double Oh! - Nocturnxs.flac",
+      "path": "/home/andreas/Music/Library/flac/DJ Double Oh! - Nocturnxs.flac",
+      "bpm": 136.0,
+      "key": "B major",
+      "camelot": "1B",
+      "energy": "high",
+      "lufs": -14.0,
+      "true_peak_dbtp": -1.0,
+      "duration_sec": 334.2,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T00:40:44.273707"
+    },
+    "Blu_sh - Whirlwind Mindsets.flac": {
+      "artist": "Blu_sh",
+      "title": "Whirlwind Mindsets",
+      "filename": "Blu_sh - Whirlwind Mindsets.flac",
+      "path": "/home/andreas/Music/Library/flac/Blu_sh - Whirlwind Mindsets.flac",
+      "bpm": 139.7,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -10.8,
+      "true_peak_dbtp": -0.3,
+      "duration_sec": 285.4,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T00:45:41.646183"
+    },
+    "Kue - Frenzy.flac": {
+      "artist": "Kue",
+      "title": "Frenzy",
+      "filename": "Kue - Frenzy.flac",
+      "path": "/home/andreas/Music/Library/flac/Kue - Frenzy.flac",
+      "bpm": 97.5,
+      "key": "A minor",
+      "camelot": "8A",
+      "energy": "high",
+      "lufs": -9.2,
+      "true_peak_dbtp": -0.6,
+      "duration_sec": 284.0,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T00:50:37.414785"
+    },
+    "Kue - Loin des yeux.flac": {
+      "artist": "Kue",
+      "title": "Loin des yeux",
+      "filename": "Kue - Loin des yeux.flac",
+      "path": "/home/andreas/Music/Library/flac/Kue - Loin des yeux.flac",
+      "bpm": 143.6,
+      "key": "G minor",
+      "camelot": "6A",
+      "energy": "high",
+      "lufs": -11.2,
+      "true_peak_dbtp": -0.9,
+      "duration_sec": 280.1,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T00:55:31.106159"
+    },
+    "TSVI, Dj Babatr - HHG.flac": {
+      "artist": "TSVI, Dj Babatr",
+      "title": "HHG",
+      "filename": "TSVI, Dj Babatr - HHG.flac",
+      "path": "/home/andreas/Music/Library/flac/TSVI, Dj Babatr - HHG.flac",
+      "bpm": 139.7,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -7.5,
+      "true_peak_dbtp": 0.2,
+      "duration_sec": 286.9,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T01:00:30.277694"
+    },
+    "Dj Babatr - Dance The Squast.flac": {
+      "artist": "Dj Babatr",
+      "title": "Dance The Squast",
+      "filename": "Dj Babatr - Dance The Squast.flac",
+      "path": "/home/andreas/Music/Library/flac/Dj Babatr - Dance The Squast.flac",
+      "bpm": 139.7,
+      "key": "Bb major",
+      "camelot": "6B",
+      "energy": "high",
+      "lufs": -9.6,
+      "true_peak_dbtp": 0.3,
+      "duration_sec": 226.8,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T01:04:28.857023"
+    },
+    "Yilberking - Fire.flac": {
+      "artist": "Yilberking",
+      "title": "Fire",
+      "filename": "Yilberking - Fire.flac",
+      "path": "/home/andreas/Music/Library/flac/Yilberking - Fire.flac",
+      "bpm": 129.2,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -13.1,
+      "true_peak_dbtp": -1.5,
+      "duration_sec": 184.4,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T01:07:44.368930"
+    },
+    "Merca Bae - Cucaracha.flac": {
+      "artist": "Merca Bae",
+      "title": "Cucaracha",
+      "filename": "Merca Bae - Cucaracha.flac",
+      "path": "/home/andreas/Music/Library/flac/Merca Bae - Cucaracha.flac",
+      "bpm": 69.8,
+      "key": "G# minor",
+      "camelot": "1A",
+      "energy": "high",
+      "lufs": -7.2,
+      "true_peak_dbtp": -0.4,
+      "duration_sec": 248.6,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T01:12:05.214877"
+    },
+    "Nick León, Dj Babatr - Xtasis.flac": {
+      "artist": "Nick León, Dj Babatr",
+      "title": "Xtasis",
+      "filename": "Nick León, Dj Babatr - Xtasis.flac",
+      "path": "/home/andreas/Music/Library/flac/Nick León, Dj Babatr - Xtasis.flac",
+      "bpm": 112.3,
+      "key": "Db major",
+      "camelot": "3B",
+      "energy": "high",
+      "lufs": -9.6,
+      "true_peak_dbtp": -0.2,
+      "duration_sec": 295.9,
+      "playlists": [
+        "Bitter Babe: own tracks and set staples"
+      ],
+      "added": "2026-12-29T01:17:13.299394"
     }
   },
-  "updated": "2026-12-28T22:27:34.076299"
+  "updated": "2026-12-29T01:17:13.299422"
 }
